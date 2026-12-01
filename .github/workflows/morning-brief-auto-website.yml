@@ -101,7 +101,7 @@ jobs:
           node scripts/fix-editorial-encoding.mjs $path --write
           if ($LASTEXITCODE -ne 0) { throw 'Editorial UTF-8 repair failed; publication blocked' }
           node scripts/validate-editorial.mjs $path
-          if ($LASTEXITCODE -ne 0) { throw 'Editorial QA failed after repair' }
+          if ($LASTEXITCODE -ne 0) { throw "Editorial QA failed for $path; see the Editorial validation error above. Only UTF-8 encoding was repaired." }
           node scripts/audit-bigdata-edition.mjs $path $research
           if ($LASTEXITCODE -ne 0) { throw 'Bigdata factual audit failed after repair' }
           node scripts/check-live-edition.mjs $path morning

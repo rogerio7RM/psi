@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { formatMarketChange } from './market-change.mjs';
 
 // Presentation adapter: runs AFTER the numeric edition has passed existing QA.
 // No new research and no rewriting of factual claims.
@@ -10,8 +11,7 @@ const banned=/\b(?:arquivo|json|pacote de pesquisa|dados n[aã]o verificados|n[a
 const editorial=[x.summary,...x.drivers.flatMap(d=>[d.reason,d.impact]),...x.sections.map(s=>s.content)];
 const offending=editorial.filter(t=>banned.test(t||''));
 if(offending.length) throw Error('Editorial text contains internal processing commentary: '+offending[0].slice(0,160));
-const formatPct=n=>(n>=0?'+':'')+n.toFixed(2).replace('.',',')+'%';
-x.markets=x.markets.map(m=>({name:m.name,value:typeof m.change==='number'?formatPct(m.change):typeof m.value==='number'?m.value.toLocaleString('pt-BR'):m.value??'—'}));
+x.markets=x.markets.map(m=>({name:m.name,value:typeof m.change==='number'?formatMarketChange(m.change,m.unit):typeof m.value==='number'?m.value.toLocaleString('pt-BR'):m.value??'—'}));
 x.drivers=x.drivers.map((d,i)=>({title:d.title||d.reason.split(/[.:;]/)[0].slice(0,65),number:typeof d.number==='string'&&!/^\d$/.test(d.number)?d.number:'Destaque '+(i+1),reason:d.reason,impact:d.impact}));
 x.sections=x.sections.map(s=>({title:s.name,items:s.content.split(/(?<=\.)\s+(?=[A-ZÀ-Ú])/u).filter(Boolean)}));
 x.title='WALL STREET ANTES DA ABERTURA';

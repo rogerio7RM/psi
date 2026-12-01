@@ -29,6 +29,8 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Build completo e deploy dry-run
         run: npm run check
+      - name: Testar QA editorial sem chamadas de API
+        run: npm run test:editorial
       - name: Testar artefatos
         run: |
           set -euo pipefail

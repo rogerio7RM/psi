@@ -18,7 +18,7 @@ const iso=yy+'-'+mm+'-'+dd;
 for(const [i,e] of x.agenda.entries()){
  if(e.officialDate!==iso) fail('agenda['+i+'] officialDate differs from edition date');
  for(const k of ['name','timeNewYork','timeMadrid','status','consensus','previous']) if(typeof e[k]!=='string'||!e[k].trim()) fail('agenda['+i+'] missing '+k);
- if(!['FUTURO','JÁ DIVULGADO'].includes(e.status)) fail('agenda['+i+'] invalid status');
+ if(!['FUTURO','JÁ DIVULGADO'].includes(e.status)) fail('agenda['+i+'] invalid status '+JSON.stringify(e.status)+'; expected FUTURO or JÁ DIVULGADO');
  if(e.status==='JÁ DIVULGADO' && (!e.result||!String(e.result).trim())) fail('released event requires result');
 }
 const requiredSections=x.kind==='morning'

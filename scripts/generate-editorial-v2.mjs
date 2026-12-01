@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import http from 'node:http';
 import { Readable } from 'node:stream';
+import { AGENDA_STATUSES, normalizeAgendaStatus } from './agenda-status.mjs';
 
 // Node fetch/undici may time out while a CPU-only Ollama loads a model,
 // before the first HTTP response header. Use native HTTP and rely on
@@ -171,7 +172,7 @@ const editorialSchema={
     markets:{type:'array',minItems:4,items:{type:'object',properties:{name:{type:'string'},value:{type:['number','null']},change:{type:['number','null']},unit:{type:'string'},context:{type:'string'}},required:['name']}},
     drivers:{type:'array',minItems:3,maxItems:3,items:{type:'object',properties:{number:{type:'integer'},reason:{type:'string'},impact:{type:'string'}},required:['number','reason','impact']}},
     sections:{type:'array',minItems:6,maxItems:6,items:{type:'object',properties:{name:{type:'string'},content:{type:'string'}},required:['name','content']}},
-    agenda:{type:'array',items:{type:'object',properties:{officialDate:{type:'string'},name:{type:'string'},timeNewYork:{type:'string'},timeMadrid:{type:'string'},status:{type:'string'},consensus:{type:'string'},previous:{type:'string'},result:{type:'string'}},required:['officialDate','name','timeNewYork','timeMadrid','status','consensus','previous']}},
+    agenda:{type:'array',items:{type:'object',properties:{officialDate:{type:'string'},name:{type:'string'},timeNewYork:{type:'string'},timeMadrid:{type:'string'},status:{type:'string',enum:AGENDA_STATUSES},consensus:{type:'string'},previous:{type:'string'},result:{type:'string'}},required:['officialDate','name','timeNewYork','timeMadrid','status','consensus','previous']}},
     sources:{type:'array',minItems:2,items:{type:'string'}}
   },
   required:['schemaVersion','date','kind','label','title','updatedAtMadrid','summary','markets','drivers','sections','agenda','sources']
@@ -214,6 +215,7 @@ const editorialGuidance=[
   'MORNING BRIEF: para cada markets[i], name deve identificar o instrumento correto: S&P 500 FUTUROS se change for dos futuros, ou S&P 500 À VISTA se for do índice à vista. Não misturar os dois em name/context.',
   'MORNING BRIEF: context de markets[i] deve descrever o sinal da variação numérica do MESMO instrumento: change negativo significa queda; positivo significa alta. Não trocar o sinal nem citar outro instrumento no mesmo context.',
   'MORNING BRIEF: se o pacote trouxer valor à vista de fechamento anterior e variação de futuros atual, NÃO combinar esses dados na mesma linha; prefira valor e change nulos quando não houver par consistente.',
+  'AGENDA: status deve ser exatamente FUTURO ou JÁ DIVULGADO, sem explicações adicionais. Usar FUTURO para evento agendado ainda não divulgado; usar JÁ DIVULGADO somente com resultado verificado.',
   'AGENDA: incluir eventos com data oficial e horário/fuso verificados, mesmo quando consenso ou anterior não estiverem disponíveis; preencher somente esses campos com Não disponível, sem inventar valores. Se faltar data ou horário oficial, excluir o evento. Se a agenda estiver vazia, não anunciar evento específico como programado em O que observar hoje.',
   'AGENDA: nunca escrever que não existe agenda oficial e, na mesma edição, anunciar uma divulgação com hora. Campos ausentes de consenso/anterior devem ser explicitamente Não disponível; nunca usar esse marcador para data, horário ou resultado já divulgado.',
   'EARNINGS: diferencie resultados já divulgados de balanços previstos após o fechamento; nunca use divulgou para empresa com evento ainda futuro.',
@@ -353,10 +355,7 @@ if(Array.isArray(edition.drivers)){
 if(Array.isArray(edition.agenda)){
   edition.agenda=edition.agenda.map(e=>{
     if(!e||typeof e!=='object') return e;
-    const st=String(e.status||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toUpperCase();
-    const status=/^(FUTURO|PREVISTO|PROGRAMADO|AGENDADO|UPCOMING|SCHEDULED)$/.test(st)?'FUTURO':
-      /^(JA DIVULGADO|DIVULGADO|PUBLICADO|RELEASED|REPORTED)$/.test(st)?'JÁ DIVULGADO':e.status;
-    return {...e,status};
+    return {...e,status:normalizeAgendaStatus(e.status)};
   });
 }
 // Guard known overclaims in limited-source historical After Market prototypes.
