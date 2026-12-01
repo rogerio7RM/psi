@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 2,
+  "date": "261201",
+  "kind": "morning",
+  "label": "Morning Brief · 01/12/2026 · Edição atrasada · Recorte das 10:33 (Madrid)",
+  "title": "MORNING BRIEF — EDIÇÃO ATRASADA",
+  "updatedAtMadrid": "2026-12-01T09:34:30.301Z",
+  "summary": "Edição da manhã de 01/12/2026, publicada com atraso. Recorte informativo das 10:33 (Madrid) / 04:33 (Nova York). As cotações e a agenda refletem esse horário; eventos marcados como FUTURO eram futuros naquele recorte. Resultados e movimentos posteriores não foram incorporados. Os futuros do S&P 500 negociavam em alta aproximada de 0,10% às 09:31 UTC, enquanto o rendimento do Treasury de 10 anos estava em 4,97%, com avanço de 4 pontos-base. A precificação de 94,1% a 96% de probabilidade de alta de 25 pontos-base pelo Fed em 9 de dezembro mantém pressão sobre ações sensíveis aos juros. Além dos indicadores industriais e de emprego, investidores acompanham a NVIDIA, cujo CEO Jensen Huang enfrenta questionamentos no Congresso sobre o desvio de chips de inteligência artificial para a China.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "+0,10%"
+    },
+    {
+      "name": "S&P 500 À VISTA",
+      "value": "+0,65%"
+    },
+    {
+      "name": "NASDAQ-100 À VISTA",
+      "value": "+1,27%"
+    },
+    {
+      "name": "DOW JONES À VISTA",
+      "value": "+0,10%"
+    },
+    {
+      "name": "RUSSELL 2000 À VISTA",
+      "value": "+0,03%"
+    },
+    {
+      "name": "VIX INDEX À VISTA",
+      "value": "-3,32%"
+    },
+    {
+      "name": "US 10Y TREASURY",
+      "value": "+4 pb"
+    },
+    {
+      "name": "WTI CRUDE",
+      "value": "+0,85%"
+    },
+    {
+      "name": "GOLD",
+      "value": "+0,40%"
+    },
+    {
+      "name": "BITCOIN",
+      "value": "+2,47%"
+    },
+    {
+      "name": "USD/BRL",
+      "value": "-0,11%"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Convicção sobre os juros do Fed",
+      "number": "Destaque 1",
+      "reason": "Convicção sobre os juros do Fed",
+      "impact": "A probabilidade estimada entre 94,1% e 96% de uma alta de 25 pontos-base em 9 de dezembro mantém o Treasury de 10 anos perto de 4,97% e limita o espaço para valorização de ações de longa duração."
+    },
+    {
+      "title": "Escrutínio regulatório sobre a NVIDIA",
+      "number": "Destaque 2",
+      "reason": "Escrutínio regulatório sobre a NVIDIA",
+      "impact": "Jensen Huang enfrenta entrevista a portas fechadas com comitês da Câmara sobre possíveis desvios de chips de inteligência artificial para a China. A incerteza pesa sobre a NVDA, que recuou 8% desde o pico posterior à sua reintegração."
+    },
+    {
+      "title": "Concentração de indicadores macroeconômicos",
+      "number": "Destaque 3",
+      "reason": "Concentração de indicadores macroeconômicos",
+      "impact": "ISM Manufacturing PMI, JOLTS e gastos com construção podem alterar as expectativas para a trajetória do Fed no primeiro trimestre de 2027, com reflexos sobre juros, dólar e ações cíclicas."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "Às 09:31 UTC, os futuros do S&P 500 estavam próximos de 7.345 pontos, em alta aproximada de 0,10%.",
+        "O Treasury de 10 anos rendia 4,97%, com avanço de 4 pontos-base, sinalizando condições financeiras mais restritivas.",
+        "Na sessão à vista de 30/11/2026, o S&P 500 avançou 0,65%, o Nasdaq-100 subiu 1,27% e o VIX caiu 3,32%, para 21,23 pontos.",
+        "Entre os demais ativos no último fechamento verificado, o WTI ganhou 0,85%, o ouro avançou 0,40% e o USD/BRL recuou 0,11%, para 5,56."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "A NVIDIA (NVDA) negociava com alta de 0,89% no mercado noturno antes da entrevista de Jensen Huang com comitês da Câmara.",
+        "No fechamento de 30/11/2026, a Alphabet (GOOGL) avançou 7,4%, apoiada pela retomada de compras em grandes empresas de tecnologia.",
+        "A Petrobras (PBR) recuou 0,5% na mesma sessão após o rebaixamento de recomendação pelo J.P. Morgan."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Em 01/12/2026, estavam previstas teleconferências futuras da NIO (NIO), referente ao terceiro trimestre, às 12:00 UTC, e da Copart (CPRT), referente ao primeiro trimestre, às 13:00 UTC.",
+        "Após o fechamento, estavam programadas para 01/12/2026 as teleconferências futuras de Marvell (MRVL), GitLab (GTLB) e nCino (NCNO), todas às 21:30 UTC e referentes ao terceiro trimestre.",
+        "Não há resultados realizados informados para esses eventos."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "A combinação entre juros longos elevados e alta probabilidade de aperto monetário favorece a seletividade em tecnologia, especialmente entre empresas de maior duração.",
+        "Na NVIDIA, o risco regulatório ligado às vendas de chips para a China adiciona um catalisador específico ao setor de semicondutores.",
+        "Em consumo, a expectativa de safra recorde de café no Brasil, de 72,5 milhões de sacas e crescimento anual de 15%, pode aliviar custos de insumos para marcas negociadas nos Estados Unidos, como Folgers e Dunkin'."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "O J.P. Morgan rebaixou a Petrobras (PBR) de Overweight para Neutral em 30/11/2026 e reduziu o preço-alvo de US$ 23 para US$ 18, citando uma perspectiva mais fraca para retorno de caixa.",
+        "Bradesco (BBD) e Itaú (ITUB) têm pagamento de juros sobre capital próprio previsto para 01/12/2026.",
+        "No câmbio, o USD/BRL ficou em 5,56 no último fechamento verificado, com queda de 0,11%; a SocGen projeta recuperação do real até 5,10 por dólar, embora destaque um déficit fiscal próximo de 10% do PIB como restrição."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Agenda prevista no recorte das 10:33 de Madrid.",
+        "A agenda começa com o Índice Redbook às 08:55 em Nova York, seguido pelo S&P Global Manufacturing PMI às 09:45.",
+        "Às 10:00, saem simultaneamente o ISM Manufacturing PMI, as vagas JOLTS de outubro e os gastos com construção.",
+        "O consenso de 55,0 para o ISM e de 7,46 milhões para o JOLTS será relevante para a precificação da reunião do Fed de 9 de dezembro.",
+        "No campo corporativo, o depoimento de Jensen Huang e as teleconferências de resultados previstas ao longo do dia concentram a atenção."
+      ]
+    }
+  ],
+  "agenda": [
+    {
+      "officialDate": "2026-12-01",
+      "name": "Índice Redbook (anual)",
+      "timeNewYork": "08:55 (EST)",
+      "timeMadrid": "14:55 (CET)",
+      "status": "FUTURO",
+      "consensus": "Não disponível",
+      "previous": "11,3%",
+      "result": "Ainda não divulgado"
+    },
+    {
+      "officialDate": "2026-12-01",
+      "name": "S&P Global Manufacturing PMI",
+      "timeNewYork": "09:45 (EST)",
+      "timeMadrid": "15:45 (CET)",
+      "status": "FUTURO",
+      "consensus": "54,5",
+      "previous": "54,9",
+      "result": "Ainda não divulgado"
+    },
+    {
+      "officialDate": "2026-12-01",
+      "name": "ISM Manufacturing PMI",
+      "timeNewYork": "10:00 (EST)",
+      "timeMadrid": "16:00 (CET)",
+      "status": "FUTURO",
+      "consensus": "55,0",
+      "previous": "55,5",
+      "result": "Ainda não divulgado"
+    },
+    {
+      "officialDate": "2026-12-01",
+      "name": "Vagas de emprego JOLTS de outubro",
+      "timeNewYork": "10:00 (EST)",
+      "timeMadrid": "16:00 (CET)",
+      "status": "FUTURO",
+      "consensus": "7,46 milhões",
+      "previous": "7,52 milhões",
+      "result": "Ainda não divulgado"
+    },
+    {
+      "officialDate": "2026-12-01",
+      "name": "Gastos com construção (mensal)",
+      "timeNewYork": "10:00 (EST)",
+      "timeMadrid": "16:00 (CET)",
+      "status": "FUTURO",
+      "consensus": "0,7%",
+      "previous": "-1,9%",
+      "result": "Ainda não divulgado"
+    }
+  ],
+  "sources": [
+    "Market Tearsheet — https://site.financialmodelingprep.com",
+    "Daily Market Outlook, December 1, 2026 | Tickmill — https://www.tickmill.com/blog/daily-market-outlook-december-1-2026",
+    "Stock Market Turns to December, the Final Month of Trading — https://markets.businessinsider.com/news/stocks/stock-market-turns-to-december-the-final-month-of-trading-1036811256"
+  ],
+  "publicationMode": "delayed-morning",
+  "researchAsOf": "2026-12-01T09:33:44.194Z"
+}
