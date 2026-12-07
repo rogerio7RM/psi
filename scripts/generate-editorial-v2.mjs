@@ -1,37 +1,21 @@
 import fs from 'node:fs/promises';
-import http from 'node:http';
-import { Readable } from 'node:stream';
+import path from 'node:path';
+import { localOllamaFetch } from './ollama-http.mjs';
 import { AGENDA_STATUSES, normalizeAgendaStatus } from './agenda-status.mjs';
-
-// Node fetch/undici may time out while a CPU-only Ollama loads a model,
-// before the first HTTP response header. Use native HTTP and rely on
-// the existing AbortController idle timeout instead.
-async function localOllamaFetch(url, options) {
-  return await new Promise((resolve, reject) => {
-    const req = http.request(new URL(url), {
-      method: 'POST',
-      headers: options.headers,
-      signal: options.signal
-    }, res => resolve({
-      ok: res.statusCode >= 200 && res.statusCode < 300,
-      status: res.statusCode,
-      body: Readable.toWeb(res),
-      text: async () => {
-        let result = '';
-        for await (const chunk of res) result += chunk.toString();
-        return result;
-      }
-    }));
-    req.on('error', reject);
-    req.end(options.body);
-  });
-}
+import { collectFreeResearch, validateFreeResearch } from './free-research.mjs';
+import { assembleFreeEdition } from './free-edition.mjs';
+import { buildFreeDraft } from './structured-morning.mjs';
 
 const kind=process.argv[2];
 if(!['morning','afterclose'].includes(kind)) throw new Error('kind must be morning or afterclose');
-const local=process.env.EDITORIAL_PROVIDER==='ollama';
-if(!local && !process.env.OPENAI_API_KEY) throw new Error('OPENAI_API_KEY missing');
-if(!process.env.EDITORIAL_RESEARCH_FILE && !process.env.BIGDATA_API_KEY) throw new Error('BIGDATA_API_KEY missing');
+const researchProvider=process.env.EDITORIAL_RESEARCH_PROVIDER || (kind==='morning'?'free-web':'bigdata');
+if(!['free-web','bigdata'].includes(researchProvider)) throw new Error('Unknown EDITORIAL_RESEARCH_PROVIDER');
+const free=researchProvider==='free-web';
+if(free && kind!=='morning') throw new Error('free-web currently supports morning only');
+// Free Morning Brief never calls a language model, regardless of inherited keys.
+const local=!free && process.env.EDITORIAL_PROVIDER==='ollama';
+if(!free && !local && !process.env.OPENAI_API_KEY) throw new Error('OPENAI_API_KEY missing');
+if(!free && !process.env.EDITORIAL_RESEARCH_FILE && !process.env.BIGDATA_API_KEY) throw new Error('BIGDATA_API_KEY missing');
 
 const now=new Date();
 const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);
@@ -138,7 +122,8 @@ Return a concise research pack for another model to edit; do not fabricate or fi
 
 const rawResearch=process.env.EDITORIAL_RESEARCH_FILE
   ? JSON.parse(await fs.readFile(process.env.EDITORIAL_RESEARCH_FILE,'utf8'))
-  : await bigdataResearch();
+  : free ? await collectFreeResearch({date:iso,answerFile:process.env.EDITORIAL_GOOGLE_ANSWER_FILE}) : await bigdataResearch();
+if(free) validateFreeResearch(rawResearch,{date:iso,historical:Boolean(process.env.EDITORIAL_TEST_DATE)});
 // Archived artifacts wrap the research in {date,kind,asOf,research}.
 const research=rawResearch?.research && rawResearch?.date ? rawResearch.research : rawResearch;
 if(typeof research?.answer!=='string'||!research.answer.trim()) throw new Error('Research pack missing answer');
@@ -153,12 +138,14 @@ const sourceRef=(s)=>{
 const sourceRefs=[...new Set((Array.isArray(research.sources)?research.sources:[]).map(sourceRef).filter(Boolean))];
 // Keep the full source objects in the private audit artifact; the editor gets only
 // the concise research answer and source identifiers, not huge duplicate tearsheets.
+// Long Google redirect URLs and duplicate bibliography consume CPU context without
+// adding facts. Full links remain in the archive and are restored deterministically.
 const editorResearch={answer:research.answer.slice(0,12000),sources:sourceRefs};
 // Save the original source pack as a private workflow artifact, not as site content.
 if(!process.env.EDITORIAL_RESEARCH_FILE){
   await fs.mkdir('editorial-audit',{recursive:true});
-  await fs.writeFile(`editorial-audit/${code}-bigdata-research.json`,JSON.stringify({date:iso,kind,asOf:new Date().toISOString(),research},null,2)+'\n');
-  if(!Array.isArray(research.sources)||sourceRefs.length<2) throw new Error('Bigdata research has fewer than two grounded references; refusing live publication');
+  await fs.writeFile(`editorial-audit/${code}-${free?'free':'bigdata'}-research.json`,JSON.stringify(free?rawResearch:{date:iso,kind,asOf:new Date().toISOString(),research},null,2)+'\n');
+  if(!Array.isArray(research.sources)||sourceRefs.length<2) throw new Error('Research has fewer than two source references');
 }
 
 
@@ -198,7 +185,7 @@ const openaiEditorialSchema=strictSchema(editorialSchema);
 const archivedResearch=Boolean(rawResearch?.research && rawResearch?.date);
 const researchAsOf=archivedResearch?Date.parse(rawResearch.asOf):NaN;
 const researchAgeMs=Date.now()-researchAsOf;
-const sameDayVerifiedReuse=archivedResearch && rawResearch.date===iso && rawResearch.kind===kind && Number.isFinite(researchAsOf) && researchAgeMs>=-120000 && researchAgeMs<=4*60*60*1000 && process.env.EDITORIAL_TEST_DATE==null;
+const sameDayVerifiedReuse=archivedResearch && rawResearch.date===iso && rawResearch.kind===kind && Number.isFinite(researchAsOf) && researchAgeMs>=-120000 && researchAgeMs<=4*60*60*1000 && !process.env.EDITORIAL_TEST_DATE;
 const historicalResearch=Boolean(process.env.EDITORIAL_TEST_DATE) || (archivedResearch && !sameDayVerifiedReuse);
 const researchModeInstruction=historicalResearch
   ? 'This is archived or test research, NOT a live edition. Clearly mark title and summary TESTE HISTÓRICO. Do not publish as live.'
@@ -241,9 +228,12 @@ const editorialGuidance=[
   'Nunca concluir que não houve outros balanços ou eventos: ausência de dados na pesquisa não é prova de ausência de eventos.',
   'Incluir todas as fontes relevantes do pacote, sem inventar outras. Não esvaziar a agenda apenas por ausência de consenso ou anterior: registrar Não disponível nesses dois campos; exigir data, hora e fuso confirmados e resultado para eventos já divulgados.'
 ].join(' ');
-const user=JSON.stringify({date:iso,kind,bigdataResearch:editorResearch,editorialGuidance});
+const editorSystem=system;
+const user=JSON.stringify({date:iso,kind,research:editorResearch,...(free?{}:{editorialGuidance})});
 let raw;
-if(local){
+if(free){
+  raw=JSON.stringify(buildFreeDraft(research));
+}else if(local){
   const endpoint=process.env.OLLAMA_URL||'http://127.0.0.1:11434';
   const controller=new AbortController();
   // Abort only if the model stops streaming, not while it is actively generating.
@@ -266,7 +256,7 @@ if(local){
         keep_alive:'10m',
         options:{temperature:0.1,num_ctx:8192,num_predict:5500},
         messages:[
-          {role:'system',content:system+' Output JSON keys: schemaVersion,date,kind,label,title,updatedAtMadrid,summary,markets,drivers,sections,agenda,sources. markets must be an array of at least 4 items; drivers exactly 3; sections exactly 6, using the six mandatory names for this edition; agenda an array, empty if unverified; sources at least 2. Each driver must contain a number, reason and impact. Keep claims tied to the provided research. Every natural-language field must be in Brazilian Portuguese; this requirement is mandatory. Never create a numeric market value absent from the research.'},
+          {role:'system',content:free?editorSystem:editorSystem+' Output JSON keys: schemaVersion,date,kind,label,title,updatedAtMadrid,summary,markets,drivers,sections,agenda,sources. markets must be an array of at least 4 items; drivers exactly 3; sections exactly 6, using the six mandatory names for this edition; agenda an array, empty if unverified; sources at least 2. Each driver must contain a number, reason and impact. Keep claims tied to the provided research. Every natural-language field must be in Brazilian Portuguese; this requirement is mandatory. Never create a numeric market value absent from the research.'},
           {role:'user',content:user}
         ]
       })
@@ -280,11 +270,16 @@ if(local){
     let pending='';
     let completed=false;
     let content='';
+    let lastProgress=Date.now();
     const consume=(line)=>{
       if(!line.trim()) return;
       const part=JSON.parse(line);
       if(part.error) throw new Error('Ollama stream error: '+part.error);
       content+=part.message?.content||'';
+      if(Date.now()-lastProgress>=60000){
+        console.log('Ollama generating:',content.length,'characters received');
+        lastProgress=Date.now();
+      }
       if(part.done) completed=true;
     };
     while(true){
@@ -310,7 +305,7 @@ if(local){
     headers:{Authorization:`Bearer ${process.env.OPENAI_API_KEY}`,'Content-Type':'application/json'},
     body:JSON.stringify({
       model:process.env.OPENAI_MODEL||'gpt-5.6',
-      input:[{role:'system',content:system},{role:'user',content:user}],
+      input:[{role:'system',content:editorSystem},{role:'user',content:user}],
       text:{format:{type:'json_schema',name:'editorial_v2',schema:openaiEditorialSchema,strict:true}},
       store:false
     })
@@ -320,7 +315,7 @@ if(local){
   raw=data.output_text ?? data.output?.flatMap(o=>o.content||[]).find(c=>c.type==='output_text')?.text;
   if(!raw) throw new Error('OpenAI returned no JSON');
 }
-const edition=JSON.parse(raw);
+const edition=free?assembleFreeEdition(JSON.parse(raw),research,{iso,code,asOf:rawResearch.asOf}):JSON.parse(raw);
 if(!Array.isArray(edition.markets)||edition.markets.length<4 || !Array.isArray(edition.sections)||edition.sections.length!==6 || !Array.isArray(edition.drivers)||edition.drivers.length!==3) throw new Error('Ollama output does not match Editorial V2 schema; refusing publication');
 // Normalize only explicit, unambiguous structural aliases; never invent content.
 if(Array.isArray(edition.sections)){
@@ -402,7 +397,7 @@ if(process.env.EDITORIAL_TEST_DATE && process.env.EDITORIAL_RESEARCH_FILE && pro
 }
 // Preserve the editor's analysis. Editorial consistency checks run separately;
 // do not overwrite entire sections with internal QA explanations.
-// For live runs, source references come from Bigdata, not model-authored citations.
+// Source references come from the collected research, not model-authored citations.
 if(!process.env.EDITORIAL_RESEARCH_FILE) edition.sources=sourceRefs;
 // Keep all source references from a verified local research pack instead of
 // letting the model silently drop sources supporting factual claims.
@@ -418,5 +413,8 @@ edition.title=typeof edition.title==='string' && edition.title.trim()
 // Use an unambiguous ISO 8601 instant instead of accepting model-invented timezone syntax.
 edition.updatedAtMadrid=new Date().toISOString();
 const suffix=kind==='afterclose'?'-afterclose':'';
-await fs.writeFile(`src/react-app/editions/${code}${suffix}.json`,JSON.stringify(edition,null,2)+'\n');
-console.log('Generated',code,kind,'from Bigdata Research Workflow via',local?'local Ollama':'OpenAI');
+if(free){edition.researchProvider=researchProvider;edition.researchAsOf=rawResearch.asOf;edition.editorialMethod='structured-no-ai';}
+const output=process.env.EDITORIAL_OUTPUT_FILE||`src/react-app/editions/${code}${suffix}.json`;
+await fs.mkdir(path.dirname(output),{recursive:true});
+await fs.writeFile(output,JSON.stringify(edition,null,2)+'\n');
+console.log('Generated',code,kind,'from',researchProvider,'via',free?'structured text (no AI)':local?'local Ollama':'OpenAI','at',output);

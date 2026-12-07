@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 2,
+  "date": "261207",
+  "kind": "morning",
+  "label": "Morning Brief · 07/12/2026 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2026-12-07T15:10:20.095Z",
+  "summary": "As quedas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em NASDAQ-100 FUTUROS. O calendário corporativo coloca Toll Brothers, Inc. (TOL) e Oil-Dri Corporation Of America (ODC) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "-0,39%"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "-1,07%"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "+0,02%"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "-0,15%"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "NASDAQ-100 FUTUROS apresenta queda e o movimento mais intenso entre os contratos acompanhados. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca Toll Brothers, Inc. (TOL), Oil-Dri Corporation Of America (ODC), Hello Group Inc. (MOMO). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Juros e inflação",
+      "number": "Destaque 3",
+      "reason": "Juros e inflação",
+      "impact": "Juros e inflação aparecem entre os temas do noticiário. Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "No recorte coletado em 07/12/2026, às 13:56 de Madrid, os contratos indicavam: S&P 500 FUTUROS em queda de 0,39%; NASDAQ-100 FUTUROS em queda de 1,07%; DOW JONES FUTUROS em alta de 0,02%; RUSSELL 2000 FUTUROS em queda de 0,15%.",
+        "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "Tesla, Nvidia, Amazon, Broadcom aparecem no noticiário acompanhado.",
+        "Notícias dessas empresas podem concentrar atenção em seus setores.",
+        "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 07/12/2026: Toll Brothers, Inc. (TOL; após o fechamento; EPS esperado: $4.88); Oil-Dri Corporation Of America (ODC; após o fechamento); Hello Group Inc. (MOMO; antes da abertura).",
+        "Previstos para 08/12/2026: BHP Group Limited (BHP; horário não informado); Synopsys, Inc. (SNPS; após o fechamento; EPS esperado: $3.09); AutoZone, Inc. (AZO; antes da abertura; EPS esperado: $36.06).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "Juros e inflação aparecem entre os temas do noticiário.",
+        "Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, Toll Brothers, Inc. (TOL) e Oil-Dri Corporation Of America (ODC) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "Investing.com: Can Stocks Hold Their Rebound? Fed, Inflation, and Earnings Take Center Stage - Investing.com — https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWkhwcWdCU2tyVGRFdUNhSHRRcTJ6NnVNazAxTUhrNTNMQklrRS1NMHpIREFEbUVILU5MMTNqLVVCbDQ2Vm5EVmE0cGl1YTBfYnBrN1Z3c1JBM1dXNXZrYXZrQlZoNUh4Nng5YzBxT2RnVTVsYzhYWlRZeVpwVUNZNnR3T3RwNW9GWDVNWjBONFV5Q1o1b1h3WmZHbkIyd3VfWWoxdlBqQUpDajZTSy1fVHpTcXRPV1F2VEhR?oc=5",
+    "Investing.com UK: Premarket movers: Tesla drops; Nvidia, Anthropic slides By Investing.com - Investing.com UK — https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVI4cWNiTnRJclZ2clhqMTZ2MTl6ZlVjdlk3UEZlc1VFTXFyYjJGQ1o2SUE5d1FmMkZDZkVaT0p6RFoxYmZfYkpTbmZWaVJqQ2dqZUVTTnpiU1ctVDVGRG0zWTZId2lBbnJVNWtLNURqc2Z6cjZsS1ZWaWlqTnNoRTlQaFF4SV9fVE9KYnZCM2lPMlpneXZSQUU0dkd3ZnFpTG56dVNmRjBHSWhX?oc=5",
+    "www.stl.news: Stock Market Today Update | Dec 7, 7:30 AM ET - www.stl.news — https://news.google.com/rss/articles/CBMifkFVX3lxTE5nWWFCb01VZUl0Z2JoaGpKT2d0aVVvS3A0b09jVkcwczBNZUY4STlLbnVwSDVYSnhvWHJ2OXRQdnY0b3JoNzJsc0FFZVcwY3NfSlFIaXBWcVkwWmc3eWRMeXI1Wk5RMXFXTFhWaFNTWVJoWjNGcVM3ZmNkQ0I0Zw?oc=5",
+    "The Business Journals: Summerfest revenue missed in 2026, but one-time events helped organizer - The Business Journals — https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWxodWJFM0c0MFpUVnRGU1J4aEd0RTFWMmhZVGdkUEpCcHdnN0ZkcHAwUkUwNWV2aUtXb1M5eDFtbnhyRU9hMGdYcEtER0s2cFRYMlMxMlBfX3Z3SXZYdUJYYXdSQVh1LVZhYm1sTEJOZFdfRUFoUGJQS011WXJOaVFZMDBPV1BLbEZ3Z3c2bmJDODV6SDBIdV9LTFlvZXAteVBCcVBfNHBtNjg?oc=5",
+    "Stockhouse: [Video Enhanced] West Red Lake Gold Reports Positive Free Cash Flow in Third Quarter - Stockhouse — https://news.google.com/rss/articles/CBMixwFBVV95cUxQcXc1cEJ3eWs5ZE8zVXpzVnhMamJoX2tPU3FZSVYxMUFxY19NOF83M1JFMGkwUV9COTV3N0pBU2dDT3BmMzdockhYZnFoRmIzVlZ3NXRxLXVCd0RXUjd0WVJhUEdvd2pWZkRWTHVsTk5lWkJWajd4T1dUOXZMMjFOZmJWNzJqb21uQUt6UzYtdklQcTRGT0Z0YkpJMFBLQVFGVHYtUGszWFZqSFNEU0V6UlBGdjhnSnFOalppUmNxZFUzZzZoNTVr?oc=5",
+    "24/7 Wall St.: Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going? - 24/7 Wall St. — https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYUdPdmU3SUp0WGhHMlBvN0VXbkRDVUdYWUwxaFVzOVpZMldFNGpHUkdIMk9QNV9JRThnQXFRT1JmVU1MTElHZ005QmFxOW5JdlN5UzJCUHFZcjBpeDZxOG5HUG1WM2J6UWdVZnVORllfVG13bWRqRzhJRTlfWjhOLXlfQWFYY3RCRy1LMWJfM2RXVE4xRm9VSC1Pa1IzNkRZWDhZdlRYUmFfeWpkMjBHV2pEazY0cXhla1hlTDVjVDd3QQ?oc=5",
+    "CNBC: Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round — https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+    "CNBC: SpaceX and Tesla terminate merger talks after valuation clash — https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+    "CNBC: Stock trading is moving toward 24/7. Here are the risks for retail investors — https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+    "Yahoo Finance: Apollo’s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a “Big Mistake” — https://247wallst.com/investing/2026/12/07/apollos-slok-says-inflation-has-peaked-and-a-fed-rate-hike-would-be-a-big-mistake/?.tsrc=rss",
+    "Yahoo Finance: 6 Of 8 Fed-Hike Dips Ended Higher. Buy Now? — https://www.trefis.com/stock/spy/articles/629959/6-of-8-fed-hike-dips-ended-higher-buy-now/2026-12-07?.tsrc=rss",
+    "Yahoo Finance: Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week — https://stocktwits.com/news-articles/markets/equity/fed-decision-broadcom-earnings-bitcoin-s-losing-streak-3-charts-to-watch-this-week/cN5WL6kR9M7?.tsrc=rss",
+    "Nasdaq — balanços previstos 2026-12-07 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-07",
+    "Nasdaq — balanços previstos 2026-12-08 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-08",
+    "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
+    "Yahoo Finance — NASDAQ-100 FUTUROS — https://finance.yahoo.com/quote/NQ%3DF/",
+    "Yahoo Finance — DOW JONES FUTUROS — https://finance.yahoo.com/quote/YM%3DF/",
+    "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2026-12-07T12:56:05.615Z",
+  "editorialMethod": "structured-no-ai"
+}

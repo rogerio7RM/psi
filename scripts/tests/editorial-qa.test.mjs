@@ -111,7 +111,7 @@ globalThis.fetch = async (url, options) => {
 `);
   const result = spawnSync(process.execPath, ['--import', pathToFileURL(preload).href, path.join(scripts, 'generate-editorial-v2.mjs'), 'morning'], {
     encoding: 'utf8', cwd: w.dir, timeout: 15000,
-    env: { ...process.env, EDITORIAL_PROVIDER: 'openai', OPENAI_API_KEY: 'offline-test', EDITORIAL_RESEARCH_FILE: w.researchPath, EDITORIAL_TEST_DATE: '2026-12-01', EDITORIAL_SYNTHETIC_TEST: 'false' }
+    env: { ...process.env, EDITORIAL_RESEARCH_PROVIDER: 'bigdata', EDITORIAL_PROVIDER: 'openai', OPENAI_API_KEY: 'offline-test', EDITORIAL_RESEARCH_FILE: w.researchPath, EDITORIAL_TEST_DATE: '2026-12-01', EDITORIAL_SYNTHETIC_TEST: 'false' }
   });
   passed(result);
   const generated = JSON.parse(fs.readFileSync(path.join(w.dir, 'src/react-app/editions/261201.json'), 'utf8'));

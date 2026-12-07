@@ -1,11 +1,5 @@
-name: PrimeSphere - Editorial V2 Dry Run
+name: PrimeSphere - Legacy Editorial V2 Dry Run (manual)
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/ollama-editorial-v2-dry-run.yml'
-      - 'scripts/generate-editorial-v2.mjs'
-      - 'scripts/validate-editorial.mjs'
   workflow_dispatch:
     inputs:
       edition:
@@ -34,9 +28,11 @@ jobs:
       run:
         shell: powershell
     env:
-      EDITORIAL_PROVIDER: openai
-      OPENAI_API_KEY: ${{ secrets.OPENAI_EDITORIAL_API_KEY }}
-      OPENAI_MODEL: gpt-5.6
+      EDITORIAL_PROVIDER: ollama
+      EDITORIAL_RESEARCH_PROVIDER: bigdata # Saved historical fixtures only; no live request
+      OLLAMA_MODEL: qwen2.5:7b
+      OPENAI_API_KEY: ''
+      BIGDATA_PAID_RESEARCH_ENABLED: 'false'
       EDITORIAL_STRICT_QA: 'true'
       EDITORIAL_SYNTHETIC_TEST: ${{ inputs.research == 'synthetic' && 'true' || 'false' }}
       EDITORIAL_TEST_DATE: ${{ (github.event_name == 'push' || inputs.research == 'archived-20261105') && '2026-11-05' || inputs.research == 'historical-20261015' && '2026-10-15' || '' }}
@@ -47,9 +43,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Check editorial API credentials
+      - name: Check local Ollama
         run: |
-          if (-not $env:OPENAI_API_KEY) { throw 'OPENAI_EDITORIAL_API_KEY missing' }
+          Invoke-RestMethod -Uri http://127.0.0.1:11434/api/tags -TimeoutSec 10 | Out-Null
       - name: Restore archived Bigdata research without paid request
         if: (github.event_name == 'push' || inputs.research == 'archived-20261105')
         uses: actions/download-artifact@v4
@@ -83,7 +79,7 @@ jobs:
         if: ${{ always() }}
         uses: actions/upload-artifact@v4
         with:
-          name: openai-editorial-v2-${{ inputs.edition || 'morning' }}
+          name: ollama-editorial-v2-${{ inputs.edition || 'morning' }}
           path: editorial-dry-run.json
           if-no-files-found: error
           retention-days: 7

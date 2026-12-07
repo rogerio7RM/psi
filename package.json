@@ -37,7 +37,9 @@
   },
   "private": true,
   "scripts": {
-    "test:editorial": "node --test scripts/tests/editorial-qa.test.mjs",
+    "test:editorial": "node --test scripts/tests/*.test.mjs",
+    "research:free": "node --use-system-ca scripts/collect-free-research.mjs",
+    "morning:free": "node --use-system-ca scripts/run-free-morning.mjs",
     "build": "tsc -b && vite build",
     "cf-typegen": "wrangler types",
     "check": "tsc -b && vite build && wrangler deploy --dry-run",

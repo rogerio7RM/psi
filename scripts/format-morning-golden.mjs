@@ -16,6 +16,7 @@ x.drivers=x.drivers.map((d,i)=>({title:d.title||d.reason.split(/[.:;]/)[0].slice
 x.sections=x.sections.map(s=>({title:s.name,items:s.content.split(/(?<=\.)\s+(?=[A-ZÀ-Ú])/u).filter(Boolean)}));
 x.title='WALL STREET ANTES DA ABERTURA';
 x.label='Morning Brief · '+x.date.slice(4,6)+'/'+x.date.slice(2,4)+'/20'+x.date.slice(0,2);
+if(x.researchProvider==='free-web') x.label+=' · Dados indicativos';
 const output=JSON.stringify(x,null,2)+'\n';
 JSON.parse(output); // Validate the exact bytes before replacing the edition.
 fs.writeFileSync(file,output,'utf8');

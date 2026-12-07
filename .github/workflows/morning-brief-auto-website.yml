@@ -1,16 +1,16 @@
 name: PrimeSphere Morning Brief - Auto Website
 on:
   schedule:
-    - cron: '7 10 * * 1-5' # 12:07 Madrid during summer (UTC+2)
-    - cron: '7 11 * * 1-5' # 12:07 Madrid during winter (UTC+1)
+    - cron: '0 10 * * *' # Every day at 10:00 Madrid, including weekends
+      timezone: 'Europe/Madrid'
   workflow_dispatch:
     inputs:
       reuse_existing_research:
-        description: 'Reuse saved research from runner (no Bigdata charge)'
+        description: 'Reuse same-day free research from runner (within four hours)'
         type: boolean
         default: false
       research_run_id:
-        description: 'Existing GitHub Actions run ID with morning-bigdata-research artifact (no Bigdata charge)'
+        description: 'Existing run ID with morning-free-research artifact (same day, within four hours)'
         type: string
         default: ''
 permissions:
@@ -27,110 +27,66 @@ jobs:
       run:
         shell: powershell
     env:
-      EDITORIAL_PROVIDER: openai
+      EDITORIAL_PROVIDER: structured
+      EDITORIAL_RESEARCH_PROVIDER: free-web
       EDITORIAL_STRICT_QA: 'true'
-      OPENAI_API_KEY: ${{ secrets.OPENAI_EDITORIAL_API_KEY }}
-      OPENAI_MODEL: gpt-5.6
-      BIGDATA_API_KEY: ${{ secrets.BIGDATA_API_KEY }}
-      BIGDATA_PAID_RESEARCH_ENABLED: 'true'
+      OPENAI_API_KEY: ''
+      BIGDATA_API_KEY: ''
+      BIGDATA_PAID_RESEARCH_ENABLED: 'false'
     steps:
-      - name: Select Madrid noon cron (allow delayed GitHub jobs)
-        id: madrid_time
-        run: |
-          if ('${{ github.event_name }}' -eq 'schedule') {
-            # GitHub cron timestamps are UTC. At 10:07 UTC Madrid is 12:07 in
-            # summer, and 11:07 UTC is 12:07 in winter. Select by the cron
-            # expression that fired, NOT the runner's actual start time:
-            # GitHub may queue a scheduled run for hours before starting it.
-            $madridHourAt1007Utc = node -e "const d=new Date();const day=d.toISOString().slice(0,10);console.log(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',hour:'2-digit',hourCycle:'h23'}).format(new Date(day+'T10:07:00Z')))"
-            $expectedCron = if ([int]$madridHourAt1007Utc -eq 12) { '7 10 * * 1-5' } else { '7 11 * * 1-5' }
-            $triggeredCron = '${{ github.event.schedule }}'
-            if ($triggeredCron -ne $expectedCron) {
-              Write-Host "Skipping alternate UTC cron ($triggeredCron); expected $expectedCron for Madrid 12:07."
-              'run_editorial=false' | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
-              exit 0
-            }
-            Write-Host "Madrid scheduled cron selected: $triggeredCron. Proceeding even if GitHub delayed job start."
-          } else {
-            Write-Host 'Manual workflow dispatch: proceed independent of clock time.'
-          }
-          'run_editorial=true' | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
       - uses: actions/checkout@v4
-        if: steps.madrid_time.outputs.run_editorial == 'true'
         with:
           persist-credentials: true
+          clean: ${{ !inputs.reuse_existing_research }}
       - uses: actions/setup-node@v4
-        if: steps.madrid_time.outputs.run_editorial == 'true'
         with:
           node-version: '22'
-      - name: Require configured Bigdata API key
-        if: steps.madrid_time.outputs.run_editorial == 'true'
-        run: |
-          if (-not $env:BIGDATA_API_KEY) { throw 'BIGDATA_API_KEY is not configured.' }
-      - name: Require configured OpenAI editorial key
-        if: steps.madrid_time.outputs.run_editorial == 'true'
-        run: |
-          if (-not $env:OPENAI_API_KEY) { throw 'OPENAI_EDITORIAL_API_KEY is not configured.' }
       - run: npm ci
-        if: steps.madrid_time.outputs.run_editorial == 'true'
-      - name: Download previously saved Bigdata research (optional, no API charge)
-        if: steps.madrid_time.outputs.run_editorial == 'true' && github.event_name == 'workflow_dispatch' && inputs.research_run_id != ''
+      - name: Download previously saved free research (optional)
+        if: github.event_name == 'workflow_dispatch' && inputs.research_run_id != ''
         uses: actions/download-artifact@v4
         with:
-          name: morning-bigdata-research
+          name: morning-free-research
           run-id: ${{ inputs.research_run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: editorial-audit
       - name: Generate and validate Morning Brief
-        if: steps.madrid_time.outputs.run_editorial == 'true'
         run: |
           $code = node -e "const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'2-digit',month:'2-digit',day:'2-digit'}).formatToParts(new Date()); console.log(['year','month','day'].map(k=>p.find(x=>x.type===k).value).join(''))"
-          $savedResearch = "editorial-audit/$code-bigdata-research.json"
+          $savedResearch = "editorial-audit/$code-free-research.json"
           if ('${{ inputs.reuse_existing_research }}' -eq 'true' -or '${{ inputs.research_run_id }}' -ne '') {
             if (-not (Test-Path $savedResearch)) { throw "Saved research not found: $savedResearch" }
             $env:EDITORIAL_RESEARCH_FILE = $savedResearch
-            Write-Host "Reusing saved research: $savedResearch (no Bigdata API call)"
+            Write-Host "Reusing free research: $savedResearch"
           }
-          node scripts/generate-editorial-v2.mjs morning
+          npm run morning:free
           if ($LASTEXITCODE -ne 0) { throw 'Generation failed' }
-          $code = node -e "const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'2-digit',month:'2-digit',day:'2-digit'}).formatToParts(new Date()); console.log(['year','month','day'].map(k=>p.find(x=>x.type===k).value).join(''))"
           $path = "src/react-app/editions/$code.json"
-          if (-not (Test-Path $path)) { throw "Generated edition missing: $path" }
-          $research = "editorial-audit/$code-bigdata-research.json"
-          if (-not (Test-Path $research)) { throw "Bigdata research audit file missing: $research" }
-          node scripts/fix-editorial-encoding.mjs $path --write
-          if ($LASTEXITCODE -ne 0) { throw 'Editorial UTF-8 repair failed; publication blocked' }
-          node scripts/validate-editorial.mjs $path
-          if ($LASTEXITCODE -ne 0) { throw "Editorial QA failed for $path; see the Editorial validation error above. Only UTF-8 encoding was repaired." }
-          node scripts/audit-bigdata-edition.mjs $path $research
-          if ($LASTEXITCODE -ne 0) { throw 'Bigdata factual audit failed after repair' }
-          node scripts/check-live-edition.mjs $path morning
-          if ($LASTEXITCODE -ne 0) { throw 'Live edition QA failed' }
-          node scripts/format-morning-golden.mjs $path
-          if ($LASTEXITCODE -ne 0) { throw 'Golden editorial formatting failed' }
+          $preview = "editorial-audit/$code-morning-preview.json"
+          if (-not (Test-Path $preview)) { throw "Generated preview missing: $preview" }
+          Copy-Item -LiteralPath $preview -Destination $path -Force
           node -e "JSON.parse(require('fs').readFileSync(process.argv[1], 'utf8')); console.log('Final edition JSON valid')" $path
           if ($LASTEXITCODE -ne 0) { throw 'Final JSON invalid; publication blocked' }
           npm run build
           if ($LASTEXITCODE -ne 0) { throw 'Build failed' }
           "EDITION_PATH=$path" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
       - name: Preserve generated edition for recovery
-        if: always() && steps.madrid_time.outputs.run_editorial == 'true'
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: morning-edition-recovery
-          path: src/react-app/editions/26*.json
+          path: editorial-audit/*-morning-*.json
           if-no-files-found: ignore
           retention-days: 14
-      - name: Archive Bigdata research for audit
-        if: always() && steps.madrid_time.outputs.run_editorial == 'true'
+      - name: Archive free research for review
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: morning-bigdata-research
-          path: editorial-audit/*-bigdata-research.json
+          name: morning-free-research
+          path: editorial-audit/*-free-research.json
           if-no-files-found: ignore
           retention-days: 14
       - name: Commit validated edition and trigger site deployment
-        if: steps.madrid_time.outputs.run_editorial == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -144,7 +100,6 @@ jobs:
             Write-Host 'Edition pushed to main. Dispatching Cloudflare deployment explicitly.'
           } else { Write-Host 'No changes to publish' }
       - name: Trigger Cloudflare deploy via GitHub API
-        if: steps.madrid_time.outputs.run_editorial == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

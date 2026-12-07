@@ -17,3 +17,9 @@ O repositório mantém a pasta `indicadores/` e todas as edições importadas do
 Veja [docs/primesphere-migration.md](docs/primesphere-migration.md) para plano de migração de domínio, proteção de credenciais e rollback. O domínio de produção ainda aponta para AppDeploy até o corte DNS.
 
 **Este repositório é público:** nunca coloque credenciais ou conteúdo restrito em commits. Os arquivos de edições incluídos são apenas conteúdos editoriais do snapshot do site.
+
+## Morning Brief sem APIs pagas
+
+`npm.cmd run morning:free` coleta notícias e calendários públicos e gera uma prévia com textos próprios estruturados no padrão atual do site. Não usa Ollama, Bigdata nem APIs de IA. A prévia fica em `editorial-audit/YYMMDD-morning-preview.json`; o comando não publica.
+
+Veja [docs/morning-brief-free.md](docs/morning-brief-free.md) para usar a coleta automática, reutilizar pesquisa e executar a automação.

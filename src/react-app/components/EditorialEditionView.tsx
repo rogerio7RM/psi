@@ -32,6 +32,8 @@ export default function EditorialEditionView({edition}:{edition:EditorialEdition
     <div className="grid gap-4 md:grid-cols-3">{edition.drivers.map((d,i)=><Box key={i} title={String(i+1).padStart(2,'0')+(d.title ? ' · '+d.title : ' · Driver de mercado')}><p><strong>IMPACTO:</strong> <SignedPercentages value={d.impact} /></p></Box>)}</div>
     <div className="grid gap-4 md:grid-cols-2">{edition.sections.map((s,i)=><Box key={s.title ?? s.name ?? i} title={s.title ?? s.name ?? 'Análise'}>{(s.items ?? (s.content ? [s.content] : [])).map((x,j)=><p key={j}><SignedPercentages value={x} /></p>)}</Box>)}
     <Box title="Agenda do dia">{edition.agenda.length ? edition.agenda.map((e,i)=><p key={i}><strong>{e.timeMadrid} Madrid / {e.timeNewYork} New York · {e.status}:</strong> {e.name}. Consenso {e.consensus}; anterior {e.previous}{e.result ? '; resultado '+e.result : ''}.</p>) : <p>Não há eventos com dados completos verificados neste pacote editorial.</p>}</Box></div>
-    <Box title="Fontes e método"><p>{edition.sources.join(' · ')}</p><p className="text-xs text-slate-400">Material informativo e educacional. Não constitui recomendação individual de investimento.</p></Box>
+    {edition.kind === 'morning'
+      ? <p className="text-xs text-slate-400">Material informativo e educacional. Não constitui recomendação individual de investimento.</p>
+      : <Box title="Fontes e método"><p>{edition.sources.join(' · ')}</p><p className="text-xs text-slate-400">Material informativo e educacional. Não constitui recomendação individual de investimento.</p></Box>}
   </div></main>;
 }

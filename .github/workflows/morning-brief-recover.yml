@@ -12,7 +12,10 @@ on:
         type: string
 permissions:
   contents: write
-  actions: read
+  actions: write
+concurrency:
+  group: primesphere-morning-editorial
+  cancel-in-progress: false
 jobs:
   recover:
     runs-on: [self-hosted, Windows, X64]
@@ -30,35 +33,37 @@ jobs:
           name: morning-edition-recovery
           run-id: ${{ inputs.source_run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          path: .
+          path: editorial-audit
       - uses: actions/download-artifact@v4
         with:
-          name: morning-bigdata-research
+          name: morning-free-research
           run-id: ${{ inputs.source_run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          path: .
+          path: editorial-audit
       - run: npm ci
       - name: Validate archived edition without new research
         run: |
           $date = '${{ inputs.edition_date }}'
-          if ($date -notmatch '^26[0-9]{4}$') { throw 'Invalid edition date' }
-          $path = "src/react-app/editions/$date.json"
-          $research = "editorial-audit/$date-bigdata-research.json"
+          if ($date -notmatch '^[0-9]{6}$') { throw 'Invalid edition date' }
+          $path = "editorial-audit/$date-morning-v2.json"
+          $research = "editorial-audit/$date-free-research.json"
           if (-not (Test-Path $path)) { throw "Missing archived edition $path" }
           if (-not (Test-Path $research)) { throw "Missing archived research $research" }
           node scripts/fix-editorial-encoding.mjs $path --write
           if ($LASTEXITCODE -ne 0) { throw 'Encoding failed' }
           node scripts/validate-editorial.mjs $path
           if ($LASTEXITCODE -ne 0) { throw 'Editorial validation failed; inspect the edition before publishing' }
-          node scripts/audit-bigdata-edition.mjs $path $research
+          node scripts/audit-free-edition.mjs $path $research
           if ($LASTEXITCODE -ne 0) { throw 'Factual audit failed' }
           node scripts/check-live-edition.mjs $path morning
           if ($LASTEXITCODE -ne 0) { throw 'Live audit failed' }
           node scripts/format-morning-golden.mjs $path
           if ($LASTEXITCODE -ne 0) { throw 'Golden format failed' }
+          $destination = "src/react-app/editions/$date.json"
+          Copy-Item -LiteralPath $path -Destination $destination -Force
           npm run build
           if ($LASTEXITCODE -ne 0) { throw 'Build failed' }
-          "EDITION_PATH=$path" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          "EDITION_PATH=$destination" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
       - name: Commit recovered edition
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
