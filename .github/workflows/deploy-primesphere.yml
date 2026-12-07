@@ -81,7 +81,7 @@ jobs:
             tail -n 12 /tmp/teste-editorial.stderr || true
             exit 1
           fi
-          for marker in 'TESTE HISTÓRICO' 'Market Pulse' 'Premarket Movers' 'Fontes e método'; do
+          for marker in 'TESTE HISTÓRICO' 'Market Pulse' 'Premarket Movers' 'Material informativo e educacional'; do
             if ! grep -Fq "$marker" /tmp/teste-editorial.html; then
               echo "::error::Historical Morning Brief missing expected marker: $marker"
               exit 1
