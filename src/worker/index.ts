@@ -4,6 +4,7 @@ import { registerSubscriberRoutes } from "./subscriber";
 type PublisherEnv = Env & {
   INSTAGRAM_ACCESS_TOKEN?: string;
   INSTAGRAM_USER_ID?: string;
+  INSTAGRAM_LOGIN_MODE?: "instagram" | "unified";
   FACEBOOK_PAGE_ACCESS_TOKEN?: string;
   FACEBOOK_PAGE_ID?: string;
   PUBLISH_ADMIN_KEY?: string;
@@ -14,7 +15,19 @@ type PublisherEnv = Env & {
 };
 const app = new Hono<{ Bindings: PublisherEnv }>();
 const GRAPH = "https://graph.instagram.com/v24.0";
+const UNIFIED_GRAPH = "https://graph.facebook.com/v27.0";
 const FB_GRAPH = "https://graph.facebook.com/v26.0";
+
+function instagramApi(env: PublisherEnv) {
+  // With Unified Login, /me is the system user, not the Instagram account.
+  if (env.INSTAGRAM_LOGIN_MODE === "unified") {
+    if (!env.INSTAGRAM_USER_ID) throw new Error("Instagram account ID required");
+    return { graph: UNIFIED_GRAPH, account: env.INSTAGRAM_USER_ID };
+  }
+  if (env.INSTAGRAM_LOGIN_MODE && env.INSTAGRAM_LOGIN_MODE !== "instagram")
+    throw new Error("Invalid Instagram login mode");
+  return { graph: GRAPH, account: "me" };
+}
 
 app.get("/api/", (c) => c.json({ name: "PrimeSphere Intelligence", publisher: "Meta API integration" }));
 
@@ -35,7 +48,8 @@ app.get("/api/publisher/instagram/status", async (c) => {
   const { INSTAGRAM_ACCESS_TOKEN: token, INSTAGRAM_USER_ID: userId } = c.env;
   if (!token || !userId) return c.json({ configured: false, reason: "Missing Instagram credentials" }, 503);
   try {
-    const url = new URL(`${GRAPH}/me`);
+    const { graph, account } = instagramApi(c.env);
+    const url = new URL(`${graph}/${account}`);
     url.searchParams.set("fields", "id,username");
     const response = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
     if (!response.ok) {
@@ -104,7 +118,8 @@ app.get("/api/publisher/instagram/duplicates/:edition", async (c) => {
   if (!token) return c.json({ verified: false, reason: "Instagram token unavailable" }, 503);
   const matches: Array<{ id: string; timestamp?: string; permalink?: string }> = [];
   try {
-    let next: string | null = `${GRAPH}/me/media?fields=id,caption,timestamp,permalink,media_type&limit=50`;
+    const { graph, account } = instagramApi(c.env);
+    let next: string | null = `${graph}/${account}/media?fields=id,caption,timestamp,permalink,media_type&limit=50`;
     let pages = 0, reachedEarlierDate = false;
     while (next && pages < 10) {
       const response: Response = await fetch(next, { headers: { Authorization: `Bearer ${token}` } });
@@ -128,18 +143,18 @@ app.get("/api/publisher/instagram/duplicates/:edition", async (c) => {
 });
 
 type MetaResponse = { id?: string; status_code?: string; error?: { message?: string } };
-async function metaPost(path: string, token: string, params: Record<string, string>): Promise<MetaResponse> {
+async function metaPost(graph: string, path: string, token: string, params: Record<string, string>): Promise<MetaResponse> {
   const body = new URLSearchParams(params);
-  const response = await fetch(`${GRAPH}/${path}`, {
+  const response = await fetch(`${graph}/${path}`, {
     method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/x-www-form-urlencoded" }, body,
   });
   const data = await response.json() as MetaResponse;
   if (!response.ok || !data.id) throw new Error(`Meta API returned HTTP ${response.status}`);
   return data;
 }
-async function waitForMedia(id: string, token: string) {
+async function waitForMedia(graph: string, id: string, token: string) {
   for (let attempt = 0; attempt < 12; attempt++) {
-    const url = new URL(`${GRAPH}/${id}`);
+    const url = new URL(`${graph}/${id}`);
     url.searchParams.set("fields", "status_code");
     const response = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
     if (!response.ok) throw new Error("Unable to check Instagram media status");
@@ -263,17 +278,18 @@ app.post("/api/publisher/instagram/carousel", async (c) => {
     return c.json({ error: "Supply 2–10 HTTPS image URLs and a caption (max 2200 chars)" }, 400);
   }
   try {
+    const { graph } = instagramApi(c.env);
     const children: string[] = [];
     for (const imageUrl of payload.images) {
-      const child = await metaPost(`${userId}/media`, token, { image_url: imageUrl, is_carousel_item: "true" });
+      const child = await metaPost(graph, `${userId}/media`, token, { image_url: imageUrl, is_carousel_item: "true" });
       children.push(child.id!);
     }
-    for (const id of children) await waitForMedia(id, token);
-    const carousel = await metaPost(`${userId}/media`, token, {
+    for (const id of children) await waitForMedia(graph, id, token);
+    const carousel = await metaPost(graph, `${userId}/media`, token, {
       media_type: "CAROUSEL", children: children.join(","), caption: payload.caption,
     });
-    await waitForMedia(carousel.id!, token);
-    const published = await metaPost(`${userId}/media_publish`, token, { creation_id: carousel.id! });
+    await waitForMedia(graph, carousel.id!, token);
+    const published = await metaPost(graph, `${userId}/media_publish`, token, { creation_id: carousel.id! });
     return c.json({ published: true, mediaId: published.id });
   } catch {
     // Never leak tokens, URLs or upstream error payloads.
@@ -303,7 +319,8 @@ async function dailyReadiness(env: PublisherEnv, edition: string) {
 async function metaDuplicateForEdition(env: PublisherEnv, edition: string, expectedCaption: string) {
   const token = env.INSTAGRAM_ACCESS_TOKEN;
   if (!token) return { verified: false, duplicateFound: false };
-  let next: string | null = `${GRAPH}/me/media?fields=id,caption,timestamp,permalink,media_type&limit=50`;
+  const { graph, account } = instagramApi(env);
+  let next: string | null = `${graph}/${account}/media?fields=id,caption,timestamp,permalink,media_type&limit=50`;
   let pages = 0, reachedEarlierDate = false, duplicateFound = false;
   while (next && pages < 10) {
     const response: Response = await fetch(next, { headers: { Authorization: `Bearer ${token}` } });
@@ -332,17 +349,18 @@ async function publishDaily(env: PublisherEnv, origin: string, edition: string, 
   if (await env.INSTAGRAM_MEDIA.head(marker)) return { published: false, reason: "Publishing already attempted; manual review required" };
   await env.INSTAGRAM_MEDIA.put(marker, JSON.stringify({ startedAt: new Date().toISOString() }), { httpMetadata: { contentType: "application/json" } });
   const token = env.INSTAGRAM_ACCESS_TOKEN, userId = env.INSTAGRAM_USER_ID;
+  const { graph } = instagramApi(env);
   const children: string[] = [];
   for (let i = 1; i <= 8; i++) {
     const filename = `card_${String(i).padStart(2, "0")}.png`;
     const imageUrl = new URL(`/api/media/${edition}/${filename}`, origin).toString();
-    const child = await metaPost(`${userId}/media`, token, { image_url: imageUrl, is_carousel_item: "true" });
+    const child = await metaPost(graph, `${userId}/media`, token, { image_url: imageUrl, is_carousel_item: "true" });
     children.push(child.id!);
   }
-  for (const id of children) await waitForMedia(id, token);
-  const carousel = await metaPost(`${userId}/media`, token, { media_type: "CAROUSEL", children: children.join(","), caption: state.caption });
-  await waitForMedia(carousel.id!, token);
-  const result = await metaPost(`${userId}/media_publish`, token, { creation_id: carousel.id! });
+  for (const id of children) await waitForMedia(graph, id, token);
+  const carousel = await metaPost(graph, `${userId}/media`, token, { media_type: "CAROUSEL", children: children.join(","), caption: state.caption });
+  await waitForMedia(graph, carousel.id!, token);
+  const result = await metaPost(graph, `${userId}/media_publish`, token, { creation_id: carousel.id! });
   await env.INSTAGRAM_MEDIA.put(`${edition}/published.json`, JSON.stringify({ mediaId: result.id, publishedAt: new Date().toISOString() }), { httpMetadata: { contentType: "application/json" } });
   return { published: true, mediaId: result.id };
 }
