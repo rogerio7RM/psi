@@ -14,7 +14,7 @@ type PublisherEnv = Env & {
   PRIVATE_CONTENT?: R2Bucket;
 };
 const app = new Hono<{ Bindings: PublisherEnv }>();
-const GRAPH = "https://graph.instagram.com/v24.0";
+const GRAPH = "https://graph.facebook.com/v27.0";
 const UNIFIED_GRAPH = "https://graph.facebook.com/v27.0";
 const FB_GRAPH = "https://graph.facebook.com/v26.0";
 

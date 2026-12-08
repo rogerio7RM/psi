@@ -16,9 +16,9 @@ const request = (path, env = {}, body) => worker.fetch(new Request(`https://publ
   ...(body ? { body: JSON.stringify(body) } : {}),
 }), { ...credentials, ...env });
 
-test('legacy status keeps the existing Instagram endpoint', async (t) => {
+test('default status uses Facebook Graph /me', async (t) => {
   t.mock.method(globalThis, 'fetch', async (url, options) => {
-    assert.equal(new URL(url).origin + new URL(url).pathname, 'https://graph.instagram.com/v24.0/me');
+    assert.equal(new URL(url).origin + new URL(url).pathname, 'https://graph.facebook.com/v27.0/me');
     assert.equal(options.headers.Authorization, 'Bearer test-token');
     return reply({ id: '12345', username: 'test-account' });
   });
