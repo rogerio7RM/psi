@@ -83,7 +83,13 @@ export function parseQuote(data, { name, symbol, now = new Date() }) {
 
 async function get(url, fetchImpl) {
   const response = await fetchImpl(url, { signal: AbortSignal.timeout(20000),
-    headers: { 'User-Agent': 'Mozilla/5.0', Accept: 'application/json,application/rss+xml,text/xml;q=0.9,*/*;q=0.8' } });
+    headers: {
+      // Nasdaq's API times out unless the request looks like a full browser request.
+      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
+      Accept: 'application/json,application/rss+xml,text/xml;q=0.9,*/*;q=0.8',
+      'Accept-Language': 'en-US,en;q=0.9',
+      ...(url.includes('nasdaq.com') ? { Origin: 'https://www.nasdaq.com', Referer: 'https://www.nasdaq.com/' } : {}),
+    } });
   if (!response.ok) throw Error(`HTTP ${response.status}`);
   return response.text();
 }
