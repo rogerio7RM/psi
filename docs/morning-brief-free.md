@@ -80,7 +80,7 @@ Para ativar:
 
 Depois de reiniciar o Windows, inicie o runner novamente caso ele ainda não tenha sido configurado como serviço ou tarefa de inicialização. Para gerar somente uma prévia local, use `npm.cmd run morning:free` no projeto, como indicado no início deste documento.
 
-O workflow pago antigo `tarefa-1-v2.yml` não tem mais agendamento nem chamadas pagas. O dry-run histórico com Ollama ficou exclusivamente manual e não faz parte deste fluxo. O After Market é separado e mantém sua configuração anterior.
+O workflow pago antigo `tarefa-1-v2.yml` não tem mais agendamento nem chamadas pagas. O dry-run histórico com Ollama ficou exclusivamente manual e não faz parte deste fluxo. O After Market está pausado desde 08/12/2026: o agendamento de `tarefa-3-v2.yml` foi removido e só resta a execução manual.
 
 Estas alterações só passam a valer no GitHub depois que os arquivos forem enviados ao repositório.
 

@@ -1,7 +1,8 @@
 name: PrimeSphere After Close - Auto Website
 on:
-  schedule:
-    - cron: '15 21 * * 1-5'
+  # Paused 2026-12-08: After Close retired for now. To resume, restore:
+  # schedule:
+  #   - cron: '15 21 * * 1-5'
   workflow_dispatch:
 permissions:
   contents: write
