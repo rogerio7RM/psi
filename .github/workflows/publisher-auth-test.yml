@@ -11,11 +11,17 @@ permissions:
 
 jobs:
   verify-publisher:
+    name: Verify ${{ matrix.channel }}
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [instagram, facebook]
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
       - name: Verify authenticated publisher status (read only)
         env:
+          CHANNEL: ${{ matrix.channel }}
           PUBLISH_ADMIN_KEY: ${{ secrets.PUBLISH_ADMIN_KEY }}
         run: |
           node <<'NODE'
@@ -23,15 +29,17 @@ jobs:
           if (!key) { console.error("BLOCKED: GitHub secret PUBLISH_ADMIN_KEY unavailable"); process.exit(1); }
           const base = "https://primesphereintelligence.com";
           const edition = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid", year:"numeric",month:"2-digit",day:"2-digit" }).format(new Date());
-          for (const path of ["/api/publisher/instagram/status", "/api/publisher/instagram/edition/" + edition]) {
+          const channel = process.env.CHANNEL;
+          const prefix = "/api/publisher/" + channel;
+          for (const path of [prefix + "/status", prefix + "/edition/" + edition]) {
             let response;
             try { response = await fetch(base + path, {headers: {"X-Publisher-Key":key}, signal: AbortSignal.timeout(15000)}); }
             catch(e) { console.error(path + ": network failure: " + e.name); process.exitCode=1; continue; }
             let body = {};
             try {body=await response.json()} catch {}
             if (path.endsWith("/status")) {
-              console.log("Meta status: HTTP " + response.status + "; configured=" + Boolean(body.configured) + "; authorized=" + Boolean(body.authorized) + "; idMatches=" + Boolean(body.idMatches) + "; upstreamHttpStatus=" + (body.httpStatus ?? "n/a") + "; metaErrorCode=" + (body.metaErrorCode ?? "n/a") + "; metaErrorSubcode=" + (body.metaErrorSubcode ?? "n/a") + "; metaErrorType=" + (body.metaErrorType ?? "n/a") + "; metaErrorMessage=" + (body.metaErrorMessage ?? "n/a"));
-              if (!response.ok || body.authorized !== true || body.idMatches !== true) process.exitCode=1;
+              console.log(channel + " status: HTTP " + response.status + "; configured=" + Boolean(body.configured) + "; authorized=" + Boolean(body.authorized) + "; idMatches=" + Boolean(body.idMatches) + "; tokenActsAsPage=" + (body.tokenActsAsPage ?? "n/a") + "; upstreamHttpStatus=" + (body.httpStatus ?? "n/a") + "; metaErrorCode=" + (body.metaErrorCode ?? "n/a") + "; metaErrorSubcode=" + (body.metaErrorSubcode ?? "n/a") + "; metaErrorType=" + (body.metaErrorType ?? "n/a") + "; metaErrorMessage=" + (body.metaErrorMessage ?? "n/a"));
+              if (!response.ok || body.configured !== true || body.authorized !== true || body.idMatches !== true || (channel === "facebook" && body.tokenActsAsPage !== true)) process.exitCode=1;
             } else {
               console.log("Edition " + edition + ": HTTP " + response.status + "; ready=" + Boolean(body.ready) + "; approved=" + Boolean(body.approved) + "; missingCards=" + JSON.stringify(body.missingCards || []) + "; alreadyPublished=" + Boolean(body.alreadyPublished) + "; automationEnabled=" + Boolean(body.automationEnabled));
               if (!response.ok) process.exitCode=1;
