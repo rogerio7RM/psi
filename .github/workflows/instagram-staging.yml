@@ -148,7 +148,7 @@ jobs:
         run: |
           node <<'NODE'
           const b=process.env.BASE_URL,k=process.env.PUBLISH_ADMIN_KEY,e=process.env.EDITION,h={"X-Publisher-Key":k,"Content-Type":"application/json"},force=process.env.FORCE_REPUBLISH==="true";
-          (async()=>{let r=await fetch(b+"/api/publisher/instagram/status",{headers:h}),j=await r.json();if(!r.ok||!j.configured||!j.authorized||!j.idMatches)throw Error("Instagram authorization failed");
+          (async()=>{let r=await fetch(b+"/api/publisher/instagram/status",{headers:h}),j=await r.json();if(!r.ok||!j.configured||!j.authorized||!j.idMatches)throw Error("Instagram authorization failed: "+JSON.stringify(j));
           r=await fetch(b+"/api/publisher/instagram/edition/"+e,{headers:h});j=await r.json();if(j.alreadyPublished&&!force){console.log("Instagram SKIPPED already published");return}if(!j.ready&&!force)throw Error("Instagram edition not ready");
           r=await fetch(b+"/api/publisher/instagram/publish/"+e,{method:"POST",headers:h,body:JSON.stringify(force?{confirmRepublish:true,correctionReason:"visual-qa-correction"}:{})});j=await r.json();console.log("Instagram",JSON.stringify(j));if(!r.ok||!j.published||!j.mediaId){if(j.reason==="Equivalent Instagram edition already exists; publication blocked"){console.log("Instagram SKIPPED equivalent edition already exists");return}throw Error(j.reason||"Instagram failed")}})().catch(e=>{console.error(e.message);process.exit(1)})
           NODE
