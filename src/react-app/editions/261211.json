@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 2,
+  "date": "261211",
+  "kind": "morning",
+  "label": "Morning Brief · 11/12/2026 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2026-12-11T08:33:36.505Z",
+  "summary": "As quedas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em NASDAQ-100 FUTUROS. O calendário corporativo coloca Johnson Outdoors Inc. (JOUT) e Mesabi Trust (MSB) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "-0,75%"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "-1,23%"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "-0,55%"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "-0,66%"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "NASDAQ-100 FUTUROS apresenta queda e o movimento mais intenso entre os contratos acompanhados. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca Johnson Outdoors Inc. (JOUT), Mesabi Trust (MSB), American Resources Corporation (AREC). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Juros e inflação",
+      "number": "Destaque 3",
+      "reason": "Juros e inflação",
+      "impact": "Juros e inflação aparecem entre os temas do noticiário. Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "No recorte coletado em 11/12/2026, às 09:33 de Madrid, os contratos indicavam: S&P 500 FUTUROS em queda de 0,75%; NASDAQ-100 FUTUROS em queda de 1,23%; DOW JONES FUTUROS em queda de 0,55%; RUSSELL 2000 FUTUROS em queda de 0,66%.",
+        "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "As notícias corporativas podem produzir movimentos distintos entre empresas do mesmo setor.",
+        "A leitura do pré-mercado exige separar a reação a fatos específicos de uma mudança geral no apetite por risco."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 11/12/2026: Johnson Outdoors Inc. (JOUT; antes da abertura; EPS esperado: ($0.79)); Mesabi Trust (MSB; horário não informado); American Resources Corporation (AREC; horário não informado; EPS esperado: ($0.10)).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "Juros e inflação aparecem entre os temas do noticiário.",
+        "Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, Johnson Outdoors Inc. (JOUT) e Mesabi Trust (MSB) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "Yahoo Finance: Invesco QQQ Trust (QQQ) Stock Price, News, Quote & History - Yahoo Finance — https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mMEpHVDlqQVR3OHg3YmM4VDVkYmhHaHBXOTBFMEpPNXJqQnozU1U3UmZJN1NsaWVPX2liN3ZZZmI5LUIxdHZISHZWYmo?oc=5",
+    "FOREX.com: S&P 500 Forecast: SPX falls after inflation data post- Fed decision - FOREX.com — https://news.google.com/rss/articles/CBMitAFBVV95cUxPVDRfZm40dGpXeVpzREU5NUdITHhyYlhVWEEwakdTODRmZU5vMUxhSktVUTU0MXE4MnFDaUZ5aFVTUzlZRW9hMnpDU3hjOWlralJ0WXZqQ09YUG91Q3RxdGMza2tyaXMzQ3lrUHVQdDBTRHdsSjBibk9fTzdnNklHeGRvSF9nSDFPU2dlVGR3Wk82ZWpzdVlWQUo4UW9PU09LRVJJQW45Qmc0LTZTeEZmYUU1ZF8?oc=5",
+    "Yahoo Finance: YPF Sociedad Anónima (YPF) Stock Price, News, Quote & History - Yahoo Finance — https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fdUg2T1NxTE53ZldWeE56LTV4TlU4VEZPbzVfSTJhUmFiMnYwbk9aR2k2YTNTZGxQUDFjTlF6cG1CWGpPb3pqVC0yZFA?oc=5",
+    "Yahoo Finance: Earnings Calendar for: - Yahoo Finance — https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGZFaUJBd2R0QzZ5U1ZGZVBfZnZBblZ6WUE1SGdEQkpLaDJNd2ZtWFh6VVBaMThLVlNVUWY3SDlxek9MQjgtNzdoSUNfQktJR09jdElFeUI2SW9BZmhCbGxtdjBGVGt0eTlQRnE3enhFaFNic1M3dW1tcXczYW5sSldFWGp3TTZoSDdvcThfeXQ3QQ?oc=5",
+    "Seeking Alpha: Uranium Energy Corp. 2027 Q1 - Results - Earnings Call Presentation (NYSE:UEC) 2026-12-11 - Seeking Alpha — https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHJWMnNrSkZIYXA3cVI2cWtwXzk5NkhFTTlfaFprZklOQ1drMTFId3h5ZDdfMTRPbGVrOGtsY1NzQWpubnVTSHdJWVV1TGJGTzhlanlPdU02T3JJdTY1TnZQbWRyOXdycEFiRVZaSWFYbjQtSDIxcVRaWDctNjIzaDVuVDVNNVdseTRsWnVSbWN3ZXFQSmR6bkItWDZGLVIxM1YtM3ZkZXROdmZHdHJYS1NoallGN0VuUmFwQklOZUVwYkFtakxn?oc=5",
+    "TrendForce: [News] SanDisk Flags Softer Consumer Demand Over Past 2–3 Months, Sees Flat to Slightly Lower Bit Demand in 2027 - TrendForce — https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOEp5V3BXM2l4LVJzQ2M2eGZNMFVWM2plbWtZQVpCU3k5UWZMQzhfWnJfM2tJWXN3NU42YXROQ0hqWWZramwzbVk1bXBZMzM3dHFXU1Z5dzNxb2hfc05yNjZsODV5Z2k0MmVsMTNXMExKV1FZaW83T2hPek9VSTREOEc5dU9seTBYbTZwS0VzNFpxbFNLdndpRmY2blZSWXZfWUlRNVhDSE5OQkFHWXl3NnNWRFNTLW5WZjhJb2dKU1J4RU5SbjM1LWpUclpqY1o0dlRqU25xTkRRZzdob1BGMHJTa2phSzda?oc=5",
+    "CNBC: U.S. House advances resolution to halt Iran war as government shutdown looms — https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+    "CNBC: Indian investors pull out from domestic stock market as foreign capital makes record comeback — https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+    "CNBC: Quantumania: How quantum computers work and why they could threaten digital security — https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+    "Yahoo Finance: Jim Cramer Warns Being Aggressive ‘Will Crush You’ After Kevin Warsh Hikes Rates: ‘Fooling Around on Margin’ Need ‘a Real Good Reason’ — https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-being-aggressive-043333181.html?.tsrc=rss",
+    "Yahoo Finance: Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027 — https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html?.tsrc=rss",
+    "Yahoo Finance: If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today — https://www.fool.com/investing/2026/12/10/if-you-d-invested-10000-in-qqq-10-years-ago-heres-how-much-you-d-have-today/?.tsrc=rss",
+    "Nasdaq — balanços previstos 2026-12-11 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-11",
+    "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
+    "Yahoo Finance — NASDAQ-100 FUTUROS — https://finance.yahoo.com/quote/NQ%3DF/",
+    "Yahoo Finance — DOW JONES FUTUROS — https://finance.yahoo.com/quote/YM%3DF/",
+    "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2026-12-11T08:33:35.945Z",
+  "editorialMethod": "structured-no-ai"
+}
