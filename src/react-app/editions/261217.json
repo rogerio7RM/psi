@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 2,
+  "date": "261217",
+  "kind": "morning",
+  "label": "Morning Brief · 17/12/2026 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2026-12-17T13:10:09.748Z",
+  "summary": "As altas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em NASDAQ-100 FUTUROS. O calendário corporativo coloca Micron Technology, Inc. (MU) e Accenture plc (ACN) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "+1,25%"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "+1,84%"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "+0,63%"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "+0,71%"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "NASDAQ-100 FUTUROS apresenta alta e o movimento mais intenso entre os contratos acompanhados. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca Micron Technology, Inc. (MU), Accenture plc (ACN), Cintas Corporation (CTAS). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Amplitude do movimento",
+      "number": "Destaque 3",
+      "reason": "Amplitude do movimento",
+      "impact": "O comportamento dos futuros e as perspectivas de lucro orientam a leitura do início do pregão. A concentração de um movimento em poucos nomes merece ser distinguida de uma mudança mais ampla no apetite por risco."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "No recorte coletado em 17/12/2026, às 14:10 de Madrid, os contratos indicavam: S&P 500 FUTUROS em alta de 1,25%; NASDAQ-100 FUTUROS em alta de 1,84%; DOW JONES FUTUROS em alta de 0,63%; RUSSELL 2000 FUTUROS em alta de 0,71%.",
+        "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "Amazon aparecem no noticiário acompanhado.",
+        "Notícias dessas empresas podem concentrar atenção em seus setores.",
+        "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 17/12/2026: Micron Technology, Inc. (MU; após o fechamento; EPS esperado: $38.22); Accenture plc (ACN; antes da abertura; EPS esperado: $3.90); Cintas Corporation (CTAS; antes da abertura; EPS esperado: $1.36).",
+        "Previstos para 18/12/2026: Carnival Corporation Ltd. (CCL; antes da abertura; EPS esperado: $0.23); Darden Restaurants, Inc. (DRI; antes da abertura; EPS esperado: $2.26); Winnebago Industries, Inc. (WGO; antes da abertura; EPS esperado: $0.30).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "O comportamento dos futuros e as perspectivas de lucro orientam a leitura do início do pregão.",
+        "A concentração de um movimento em poucos nomes merece ser distinguida de uma mudança mais ampla no apetite por risco."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, Micron Technology, Inc. (MU) e Accenture plc (ACN) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "Benzinga: Lennar Posts Downbeat Q4 Results, Joins MillerKnoll, T1 Energy And Other Big Stocks Moving Lower In Thurs - Benzinga — https://news.google.com/rss/articles/CBMilgJBVV95cUxNQkpqQmtVZHVYeHpwTzE5eldlS3JDN25kODVjNDN3MGd1RldIVms0VHN1YkNqdnJrSEN1RHN3Mm52QWo2Sm9INXMtWmtGZjR3WVpGUElOeVZXN2lIcVFyWUg2WTZjazBJcEFXdGpTaVRjMmM4eTUxTEdDbXNhSFdyWkVtV0VzWDhsZlM4RVZ6QXEyVElxUUs0RGJ0Sjd4Y0NYRmhNZ3Z3em5KR3NqR3dvRW43cDVzNE5JZkowQlpnQnQzVzllWW40MlA1dXRpUkduQ014ZDRPMEN2eFRDS013ajdWVU1XcGNLMV81M2R6MUZ0SWtyUmNyNDN1RFU3dnJKTkpvQ3NZdWVZN3FCLXB2WUY0RUg0QQ?oc=5",
+    "STL.News: Stock Market Today: Bank of England Holds, Dec 17 AM - STL.News — https://news.google.com/rss/articles/CBMif0FVX3lxTFBZM3VFc3cySVg3bndoR2dDZVhDN3h4R24zVUFIYXBoWkNVTjl3QVh6ZW1vdVFPNE9CcU1MckZodHNYYWpZazJhTUpyWnRfaU56dm1wT3dObDl6bjZCVDFmRE1raTE3bGdzM2c5NlNnTUFJWXNkWlRUc014a2pfLVU?oc=5",
+    "Barron's: S&P 500 Futures Climb in Premarket Trading; Moderna, Credicorp Lead - Barron's — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTYtSkNJR29QOEJXWjNHQ0pBT2U2T3BWZzFkQ0ttTU04WFY0eDRCd3p0U3V2Y3licndqYktUMkVUeUVvN1g5SjhsRUlpVXVValJnT0taXzdpMVhkQm1zSFZneEhqc1NGakhiZ3g5bldZV0NLcFFlY0ZBQ1VJVnN5NDRLdWJPcjRwT2lWMnZ6V2kzOFdqS0VEQjU1d1JZYzRLeVkzR0hTOXVnQzg?oc=5",
+    "Seeking Alpha: Currys plc 2027 Q2 - Results - Earnings Call Presentation (CURYY) 2026-12-17 - Seeking Alpha — https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUJWcFktdUh4UUFHVDRsc3NTb2tldnN5VXpId1hfU0lVS3RybWoyVkNqNmFEYWppSG9GZm1YNTg5eXo1bHdUNjU2bjZneHE1NVd3Ulh3TGtFSi1qWFJXSnB0Rk9SWW9KclR0QkFEdkZRc0VyMnVGYm9lQjBkNWJoTURBNnBUMlNZNW9nLWJLMF9XSXRpZTUyUndfZE9jSDcxd05YZUQ4R1YtZlRSeV93LXFfZF93cW9vLWxJ?oc=5",
+    "Seeking Alpha: Top Glove Corporation Bhd. 2027 Q1 - Results - Earnings Call Presentation (TGLVY) 2026-12-17 - Seeking Alpha — https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ1dVZ1N1NDl2UzM4ejV6VGw4V1NHSTBFX3NFNWtEOWxYdmg3azltZ085alpFV1YxM1RrU0J1eUFjS0VkYUJUNUF1Z09nMWRoS0dlbGE0dzM1RThDUUZtWE1tTjdZczN1UVVQMWZBUGNxVjRSenpUaUNzX1lGUlBjUE16bl9FV2d2RnRnbkNCR2w2ODFhOV9wLUlqRFIxMHhaT3lmS3ExUmRBbklzY01XRzZSY29KTnplRVF5Ni02VG8tSVJyZ2psTlJvUkxjdzQ?oc=5",
+    "Seeking Alpha: InTest Corporation (INTT) Presents at Northland Growth Conference - Slideshow (INTT) 2026-12-17 - Seeking Alpha — https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3ZLZEJ4MEl3eGZFZ1RkazVSQVo0Ykh3MlNjZHVfY1ZHYlY4STZzeGdyM0l1OXcwOUNSamJJSUdNYmMxZjFJc1FDM3VHeUdweWJEV1dpaVllbDBFbm9RV1VHZGU0NTIxY1VONUhqNHVBT0FYRHVPamJFQS1oRjVUc0x0bV9LUDliVEh2and0ckNfOVR6ZWk4RUdVb0c1aFFlajRUMVNseUNxSXJaSU9rakp2UGk?oc=5",
+    "CNBC: Wall Street is growing wary of AI debt. Here’s what it will still finance — https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+    "CNBC: New York City Council votes on delivery bill Amazon has fought for months — https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "CNBC: Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial — https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+    "Yahoo Finance: Value Stocks & ETFs Top Growth in 2026: What Awaits in 2027? — https://finance.yahoo.com/markets/stocks/articles/value-stocks-etfs-top-growth-120000643.html?.tsrc=rss",
+    "Yahoo Finance: Retirees Have a 1,400% Micron Problem to Solve Before They’re Safe — https://247wallst.com/investing/2026/12/17/retirees-have-a-1400-micron-problem-to-solve-before-theyre-safe/?.tsrc=rss",
+    "Yahoo Finance: Zacks Investment Ideas feature highlights: QQQ, TQQQ and NVDA — https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-092200670.html?.tsrc=rss",
+    "Nasdaq — balanços previstos 2026-12-17 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-17",
+    "Nasdaq — balanços previstos 2026-12-18 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-18",
+    "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
+    "Yahoo Finance — NASDAQ-100 FUTUROS — https://finance.yahoo.com/quote/NQ%3DF/",
+    "Yahoo Finance — DOW JONES FUTUROS — https://finance.yahoo.com/quote/YM%3DF/",
+    "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2026-12-17T13:10:06.103Z",
+  "editorialMethod": "structured-no-ai"
+}
