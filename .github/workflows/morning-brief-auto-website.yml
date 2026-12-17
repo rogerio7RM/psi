@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish-morning:
-    runs-on: [self-hosted, Windows, X64]
+    runs-on: windows-latest
     timeout-minutes: 100
     defaults:
       run:
