@@ -4,24 +4,24 @@
   "kind": "morning",
   "label": "Morning Brief · 17/12/2026 · Dados indicativos",
   "title": "WALL STREET ANTES DA ABERTURA",
-  "updatedAtMadrid": "2026-12-17T14:08:22.780Z",
+  "updatedAtMadrid": "2026-12-17T15:40:39.649Z",
   "summary": "As altas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em NASDAQ-100 FUTUROS. O calendário corporativo coloca Micron Technology, Inc. (MU) e Accenture plc (ACN) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
   "markets": [
     {
       "name": "S&P 500 FUTUROS",
-      "value": "+1,11%"
+      "value": "+2,28%"
     },
     {
       "name": "NASDAQ-100 FUTUROS",
-      "value": "+1,66%"
+      "value": "+3,08%"
     },
     {
       "name": "DOW JONES FUTUROS",
-      "value": "+0,50%"
+      "value": "+1,42%"
     },
     {
       "name": "RUSSELL 2000 FUTUROS",
-      "value": "+0,57%"
+      "value": "+1,69%"
     }
   ],
   "drivers": [
@@ -48,14 +48,14 @@
     {
       "title": "Market Pulse",
       "items": [
-        "No recorte coletado em 17/12/2026, às 15:08 de Madrid, os contratos indicavam: S&P 500 FUTUROS em alta de 1,11%; NASDAQ-100 FUTUROS em alta de 1,66%; DOW JONES FUTUROS em alta de 0,50%; RUSSELL 2000 FUTUROS em alta de 0,57%.",
+        "No recorte coletado em 17/12/2026, às 16:40 de Madrid, os contratos indicavam: S&P 500 FUTUROS em alta de 2,28%; NASDAQ-100 FUTUROS em alta de 3,08%; DOW JONES FUTUROS em alta de 1,42%; RUSSELL 2000 FUTUROS em alta de 1,69%.",
         "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
       ]
     },
     {
       "title": "Premarket Movers",
       "items": [
-        "Nvidia aparecem no noticiário acompanhado.",
+        "Nvidia, AMD aparecem no noticiário acompanhado.",
         "Notícias dessas empresas podem concentrar atenção em seus setores.",
         "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
       ]
@@ -93,18 +93,18 @@
   ],
   "agenda": [],
   "sources": [
-    "Benzinga: Lennar Posts Downbeat Q4 Results, Joins MillerKnoll, T1 Energy And Other Big Stocks Moving Lower In Thurs - Benzinga — https://news.google.com/rss/articles/CBMilgJBVV95cUxNQkpqQmtVZHVYeHpwTzE5eldlS3JDN25kODVjNDN3MGd1RldIVms0VHN1YkNqdnJrSEN1RHN3Mm52QWo2Sm9INXMtWmtGZjR3WVpGUElOeVZXN2lIcVFyWUg2WTZjazBJcEFXdGpTaVRjMmM4eTUxTEdDbXNhSFdyWkVtV0VzWDhsZlM4RVZ6QXEyVElxUUs0RGJ0Sjd4Y0NYRmhNZ3Z3em5KR3NqR3dvRW43cDVzNE5JZkowQlpnQnQzVzllWW40MlA1dXRpUkduQ014ZDRPMEN2eFRDS013ajdWVU1XcGNLMV81M2R6MUZ0SWtyUmNyNDN1RFU3dnJKTkpvQ3NZdWVZN3FCLXB2WUY0RUg0QQ?oc=5",
-    "STL.News: Stock Market Today: Bank of England Holds, Dec 17 AM - STL.News — https://news.google.com/rss/articles/CBMif0FVX3lxTFBZM3VFc3cySVg3bndoR2dDZVhDN3h4R24zVUFIYXBoWkNVTjl3QVh6ZW1vdVFPNE9CcU1MckZodHNYYWpZazJhTUpyWnRfaU56dm1wT3dObDl6bjZCVDFmRE1raTE3bGdzM2c5NlNnTUFJWXNkWlRUc014a2pfLVU?oc=5",
-    "Barron's: S&P 500 Futures Climb in Premarket Trading; Moderna, Credicorp Lead - Barron's — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTYtSkNJR29QOEJXWjNHQ0pBT2U2T3BWZzFkQ0ttTU04WFY0eDRCd3p0U3V2Y3licndqYktUMkVUeUVvN1g5SjhsRUlpVXVValJnT0taXzdpMVhkQm1zSFZneEhqc1NGakhiZ3g5bldZV0NLcFFlY0ZBQ1VJVnN5NDRLdWJPcjRwT2lWMnZ6V2kzOFdqS0VEQjU1d1JZYzRLeVkzR0hTOXVnQzg?oc=5",
+    "FXEmpire: Nasdaq 100 and S&P500: Nvidia and AMD Gains Fuel Stock Market Rebound - FXEmpire — https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMW1qa3VIZU91blFQOWtyRFdUTHJoX1U5MWZFVjdqc1BkallEMVQ4R0hYVlhGWllZcDh3VTZxb3YtZVVvN0xfcTlGdXMyZ2U3WXJVdGY3OHBVdFZGTHB4RTN5Y2ZsTk4wak5kamhvVUJhZDBUeHFXWUlFV0ZMZ3VLYXBzU092ZDJUOEFncFRMMVFQaDhabERlaGNxbDhockpGeUdMX1hjQVNybkkwYlljc3lpSUE3ckRfVnRQTmJ6OVpaQm8yRzYzMVZkeUF6UEtHbE1wWVhXMGJ3Q3dsMEtGUkVRM0dXS0tUQWc?oc=5",
+    "BigGo Finance: Chip Stocks Extend Rally as Nvidia Rises 5% Ahead of Lutnick Hearing, Micron Earnings - BigGo Finance — https://news.google.com/rss/articles/CBMidkFVX3lxTE51MmE4VmNXQWRNT05oNEFWODZ4VlRiWlVmN3NrbHhBVi1Ed193X2d1NWZBQmk3OFFqV1dqX1l3RlBaeXNXaTFZQUhMTTJSSDhhZVhaTUNxeE9lUVQ0V3J3bHdNRmJPVFFaZ19Ka09UbFlZQmY4QWc?oc=5",
+    "Yahoo Finance: Wall Street Futures Point to Further Gains as Technology Shares Advance and Jobless Claims Decline: Dow Jones, S&P, Nasdaq - Yahoo Finance — https://news.google.com/rss/articles/CBMinwFBVV95cUxOS29OTTNtTGVxOUhSRDVPZUhiZWhYZmR3RklLeVE5RjZTTTFwVW1yNjV4d3lOaENkd1Bjc3lrTWZXRTdtVWJySTNNc0FEa0VhZXd5Mmc2eXNDWmVjc2h2VmhlR3ltSHdtOFJjb2xOMGh1aW9yc0Rudk03UXFjRlgtTWxpZHhwTU1EVFFYRXF5SjVmUXptdy14dGVsQmplVTA?oc=5",
+    "24/7 Wall St.: Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St. — https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUFZZ0NOX05sbW94NzYzSFRKeXkycml4bjFCcVVhMEc4TkdfZ2JrSXd4czNKdXNIWVBwOVZZVTQ5YlZMRVJVSXRIQTBsdVIwbi1sWGdHUEQxTHJ6RGIySERvM3BkOERJbnlpOFZBbzlnUFpqamt1OTYzYzB4UGRHZkk0YzFQaVZRLThaTS1JSmh1Z244blg4OEQyYnB3UDF1elBrcXh2TjlDZktPWkhSY25BUlBQN3c?oc=5",
     "Seeking Alpha: Currys plc 2027 Q2 - Results - Earnings Call Presentation (CURYY) 2026-12-17 - Seeking Alpha — https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUJWcFktdUh4UUFHVDRsc3NTb2tldnN5VXpId1hfU0lVS3RybWoyVkNqNmFEYWppSG9GZm1YNTg5eXo1bHdUNjU2bjZneHE1NVd3Ulh3TGtFSi1qWFJXSnB0Rk9SWW9KclR0QkFEdkZRc0VyMnVGYm9lQjBkNWJoTURBNnBUMlNZNW9nLWJLMF9XSXRpZTUyUndfZE9jSDcxd05YZUQ4R1YtZlRSeV93LXFfZF93cW9vLWxJ?oc=5",
     "Seeking Alpha: Top Glove Corporation Bhd. 2027 Q1 - Results - Earnings Call Presentation (TGLVY) 2026-12-17 - Seeking Alpha — https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ1dVZ1N1NDl2UzM4ejV6VGw4V1NHSTBFX3NFNWtEOWxYdmg3azltZ085alpFV1YxM1RrU0J1eUFjS0VkYUJUNUF1Z09nMWRoS0dlbGE0dzM1RThDUUZtWE1tTjdZczN1UVVQMWZBUGNxVjRSenpUaUNzX1lGUlBjUE16bl9FV2d2RnRnbkNCR2w2ODFhOV9wLUlqRFIxMHhaT3lmS3ExUmRBbklzY01XRzZSY29KTnplRVF5Ni02VG8tSVJyZ2psTlJvUkxjdzQ?oc=5",
-    "Yahoo Finance UK: Earnings calendar for: - Yahoo Finance UK — https://news.google.com/rss/articles/CBMilgFBVV95cUxNemVzYXpWQk1oWThiVDhqeXNuOWZETDNOLU9FbTdhWmV3dm9JQTVfbmkwTHVPUktOOFhXY0RTMl81X0JXWkNPa1pJbjl0eWFIS0RXeGtidXVfaDJ3T2xHVzhiZWZQRUlCd0dkaTFoOFA0bnA4UDBMUkg2VEp6eVhjX3EtbkhNOFlxdmhmemsyN0JuUFNreGc?oc=5",
+    "CNBC: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement — https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+    "CNBC: U.S. and South Korean officials reject claims Washington wanted a piece of Samsung — https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
     "CNBC: European Central Bank follows Fed with rate hike after surprise UK hold — https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-    "CNBC: Jim Cramer's top 10 things to watch in the stock market Thursday — https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
-    "CNBC: Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids — https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-    "Yahoo Finance: Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps With Earnings On Tap (Live Coverage) — https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow.html?.tsrc=rss",
-    "Yahoo Finance: Exchange-Traded Funds, Equity Futures Higher Pre-Bell Thursday as Technology Shares Rebound — https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130957753.html?.tsrc=rss",
-    "Yahoo Finance: Value Stocks & ETFs Top Growth in 2026: What Awaits in 2027? — https://finance.yahoo.com/markets/stocks/articles/value-stocks-etfs-top-growth-120000643.html?.tsrc=rss",
+    "Yahoo Finance: Stock Market Today: Dow Up 500 Points As Lutnick Testifies; Chip Firms, Micron Surge (Live Coverage) — https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-up.html?.tsrc=rss",
+    "Yahoo Finance: Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall — https://247wallst.com/investing/2026/12/17/retirees-who-thought-three-index-funds-made-them-bulletproof-just-triple-dipped-into-two-stocks-in-free-fall/?.tsrc=rss",
+    "Yahoo Finance: A Death Cross Hits His Stocks at 62, and He Claims Social Security So He Never Has to Sell. History Says 4 of 5 Like It Passed in Three Months, but His Decision Is Far Harder to Undo — https://247wallst.com/personal-finance/social-security/2026/12/17/a-death-cross-hits-his-stocks-at-62-and-he-claims-social-security-so-he-never-has-to-sell-history-says-4-of-5-like-it-passed-in-three-months-but-his-decision-is-far-harder-to-undo/?.tsrc=rss",
     "Nasdaq — balanços previstos 2026-12-17 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-17",
     "Nasdaq — balanços previstos 2026-12-18 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-18",
     "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
@@ -113,6 +113,6 @@
     "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
   ],
   "researchProvider": "free-web",
-  "researchAsOf": "2026-12-17T14:08:22.365Z",
+  "researchAsOf": "2026-12-17T15:40:39.114Z",
   "editorialMethod": "structured-no-ai"
 }
