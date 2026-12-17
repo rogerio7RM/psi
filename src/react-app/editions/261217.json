@@ -4,24 +4,24 @@
   "kind": "morning",
   "label": "Morning Brief · 17/12/2026 · Dados indicativos",
   "title": "WALL STREET ANTES DA ABERTURA",
-  "updatedAtMadrid": "2026-12-17T13:10:09.748Z",
+  "updatedAtMadrid": "2026-12-17T14:08:22.780Z",
   "summary": "As altas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em NASDAQ-100 FUTUROS. O calendário corporativo coloca Micron Technology, Inc. (MU) e Accenture plc (ACN) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
   "markets": [
     {
       "name": "S&P 500 FUTUROS",
-      "value": "+1,25%"
+      "value": "+1,11%"
     },
     {
       "name": "NASDAQ-100 FUTUROS",
-      "value": "+1,84%"
+      "value": "+1,66%"
     },
     {
       "name": "DOW JONES FUTUROS",
-      "value": "+0,63%"
+      "value": "+0,50%"
     },
     {
       "name": "RUSSELL 2000 FUTUROS",
-      "value": "+0,71%"
+      "value": "+0,57%"
     }
   ],
   "drivers": [
@@ -38,24 +38,24 @@
       "impact": "O radar corporativo destaca Micron Technology, Inc. (MU), Accenture plc (ACN), Cintas Corporation (CTAS). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
     },
     {
-      "title": "Amplitude do movimento",
+      "title": "Juros e inflação",
       "number": "Destaque 3",
-      "reason": "Amplitude do movimento",
-      "impact": "O comportamento dos futuros e as perspectivas de lucro orientam a leitura do início do pregão. A concentração de um movimento em poucos nomes merece ser distinguida de uma mudança mais ampla no apetite por risco."
+      "reason": "Juros e inflação",
+      "impact": "Juros e inflação aparecem entre os temas do noticiário. Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
     }
   ],
   "sections": [
     {
       "title": "Market Pulse",
       "items": [
-        "No recorte coletado em 17/12/2026, às 14:10 de Madrid, os contratos indicavam: S&P 500 FUTUROS em alta de 1,25%; NASDAQ-100 FUTUROS em alta de 1,84%; DOW JONES FUTUROS em alta de 0,63%; RUSSELL 2000 FUTUROS em alta de 0,71%.",
+        "No recorte coletado em 17/12/2026, às 15:08 de Madrid, os contratos indicavam: S&P 500 FUTUROS em alta de 1,11%; NASDAQ-100 FUTUROS em alta de 1,66%; DOW JONES FUTUROS em alta de 0,50%; RUSSELL 2000 FUTUROS em alta de 0,57%.",
         "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
       ]
     },
     {
       "title": "Premarket Movers",
       "items": [
-        "Amazon aparecem no noticiário acompanhado.",
+        "Nvidia aparecem no noticiário acompanhado.",
         "Notícias dessas empresas podem concentrar atenção em seus setores.",
         "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
       ]
@@ -71,8 +71,8 @@
     {
       "title": "Market Themes",
       "items": [
-        "O comportamento dos futuros e as perspectivas de lucro orientam a leitura do início do pregão.",
-        "A concentração de um movimento em poucos nomes merece ser distinguida de uma mudança mais ampla no apetite por risco."
+        "Juros e inflação aparecem entre os temas do noticiário.",
+        "Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
       ]
     },
     {
@@ -98,13 +98,13 @@
     "Barron's: S&P 500 Futures Climb in Premarket Trading; Moderna, Credicorp Lead - Barron's — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTYtSkNJR29QOEJXWjNHQ0pBT2U2T3BWZzFkQ0ttTU04WFY0eDRCd3p0U3V2Y3licndqYktUMkVUeUVvN1g5SjhsRUlpVXVValJnT0taXzdpMVhkQm1zSFZneEhqc1NGakhiZ3g5bldZV0NLcFFlY0ZBQ1VJVnN5NDRLdWJPcjRwT2lWMnZ6V2kzOFdqS0VEQjU1d1JZYzRLeVkzR0hTOXVnQzg?oc=5",
     "Seeking Alpha: Currys plc 2027 Q2 - Results - Earnings Call Presentation (CURYY) 2026-12-17 - Seeking Alpha — https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUJWcFktdUh4UUFHVDRsc3NTb2tldnN5VXpId1hfU0lVS3RybWoyVkNqNmFEYWppSG9GZm1YNTg5eXo1bHdUNjU2bjZneHE1NVd3Ulh3TGtFSi1qWFJXSnB0Rk9SWW9KclR0QkFEdkZRc0VyMnVGYm9lQjBkNWJoTURBNnBUMlNZNW9nLWJLMF9XSXRpZTUyUndfZE9jSDcxd05YZUQ4R1YtZlRSeV93LXFfZF93cW9vLWxJ?oc=5",
     "Seeking Alpha: Top Glove Corporation Bhd. 2027 Q1 - Results - Earnings Call Presentation (TGLVY) 2026-12-17 - Seeking Alpha — https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ1dVZ1N1NDl2UzM4ejV6VGw4V1NHSTBFX3NFNWtEOWxYdmg3azltZ085alpFV1YxM1RrU0J1eUFjS0VkYUJUNUF1Z09nMWRoS0dlbGE0dzM1RThDUUZtWE1tTjdZczN1UVVQMWZBUGNxVjRSenpUaUNzX1lGUlBjUE16bl9FV2d2RnRnbkNCR2w2ODFhOV9wLUlqRFIxMHhaT3lmS3ExUmRBbklzY01XRzZSY29KTnplRVF5Ni02VG8tSVJyZ2psTlJvUkxjdzQ?oc=5",
-    "Seeking Alpha: InTest Corporation (INTT) Presents at Northland Growth Conference - Slideshow (INTT) 2026-12-17 - Seeking Alpha — https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3ZLZEJ4MEl3eGZFZ1RkazVSQVo0Ykh3MlNjZHVfY1ZHYlY4STZzeGdyM0l1OXcwOUNSamJJSUdNYmMxZjFJc1FDM3VHeUdweWJEV1dpaVllbDBFbm9RV1VHZGU0NTIxY1VONUhqNHVBT0FYRHVPamJFQS1oRjVUc0x0bV9LUDliVEh2and0ckNfOVR6ZWk4RUdVb0c1aFFlajRUMVNseUNxSXJaSU9rakp2UGk?oc=5",
-    "CNBC: Wall Street is growing wary of AI debt. Here’s what it will still finance — https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-    "CNBC: New York City Council votes on delivery bill Amazon has fought for months — https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "CNBC: Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial — https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+    "Yahoo Finance UK: Earnings calendar for: - Yahoo Finance UK — https://news.google.com/rss/articles/CBMilgFBVV95cUxNemVzYXpWQk1oWThiVDhqeXNuOWZETDNOLU9FbTdhWmV3dm9JQTVfbmkwTHVPUktOOFhXY0RTMl81X0JXWkNPa1pJbjl0eWFIS0RXeGtidXVfaDJ3T2xHVzhiZWZQRUlCd0dkaTFoOFA0bnA4UDBMUkg2VEp6eVhjX3EtbkhNOFlxdmhmemsyN0JuUFNreGc?oc=5",
+    "CNBC: European Central Bank follows Fed with rate hike after surprise UK hold — https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+    "CNBC: Jim Cramer's top 10 things to watch in the stock market Thursday — https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+    "CNBC: Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids — https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+    "Yahoo Finance: Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps With Earnings On Tap (Live Coverage) — https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow.html?.tsrc=rss",
+    "Yahoo Finance: Exchange-Traded Funds, Equity Futures Higher Pre-Bell Thursday as Technology Shares Rebound — https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130957753.html?.tsrc=rss",
     "Yahoo Finance: Value Stocks & ETFs Top Growth in 2026: What Awaits in 2027? — https://finance.yahoo.com/markets/stocks/articles/value-stocks-etfs-top-growth-120000643.html?.tsrc=rss",
-    "Yahoo Finance: Retirees Have a 1,400% Micron Problem to Solve Before They’re Safe — https://247wallst.com/investing/2026/12/17/retirees-have-a-1400-micron-problem-to-solve-before-theyre-safe/?.tsrc=rss",
-    "Yahoo Finance: Zacks Investment Ideas feature highlights: QQQ, TQQQ and NVDA — https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-092200670.html?.tsrc=rss",
     "Nasdaq — balanços previstos 2026-12-17 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-17",
     "Nasdaq — balanços previstos 2026-12-18 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-18",
     "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
@@ -113,6 +113,6 @@
     "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
   ],
   "researchProvider": "free-web",
-  "researchAsOf": "2026-12-17T13:10:06.103Z",
+  "researchAsOf": "2026-12-17T14:08:22.365Z",
   "editorialMethod": "structured-no-ai"
 }
