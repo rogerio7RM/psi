@@ -1,7 +1,9 @@
 name: PrimeSphere Morning Brief - Auto Website
 on:
   schedule:
-    - cron: '0 10 * * *' # Every day at 10:00 Madrid, including weekends
+    # Primary trigger is the Cloudflare Worker psi-morning-cron (scheduler/morning-cron), which dispatches at 10:00 Madrid.
+    # GitHub's schedule runs hours late for this repo; it stays only as a backup and skips if today's edition exists.
+    - cron: '0 10 * * *'
       timezone: 'Europe/Madrid'
   workflow_dispatch:
     inputs:
@@ -13,6 +15,10 @@ on:
         description: 'Existing run ID with morning-free-research artifact (same day, within four hours)'
         type: string
         default: ''
+      skip_if_published:
+        description: "Skip if today's edition is already on main (used by the Cloudflare cron)"
+        type: boolean
+        default: false
 permissions:
   contents: write
   actions: write
@@ -20,7 +26,31 @@ concurrency:
   group: primesphere-morning-editorial
   cancel-in-progress: false
 jobs:
+  check-published:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: src/react-app/editions
+      - id: check
+        run: |
+          code=$(TZ=Europe/Madrid date +%y%m%d)
+          guard=false
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.skip_if_published }}" = "true" ]; then guard=true; fi
+          if [ "$guard" = "true" ] && [ -f "src/react-app/editions/$code.json" ]; then
+            echo "Edition $code already published; skipping this run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Publishing edition $code (guard=$guard)."
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
   publish-morning:
+    needs: check-published
+    if: needs.check-published.outputs.skip != 'true'
     runs-on: windows-latest
     timeout-minutes: 100
     defaults:

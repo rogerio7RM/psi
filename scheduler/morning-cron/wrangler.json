@@ -1,0 +1,19 @@
+{
+	"$schema": "../../node_modules/wrangler/config-schema.json",
+	"name": "psi-morning-cron",
+	"main": "./index.js",
+	"compatibility_date": "2025-10-08",
+	"workers_dev": false,
+	"preview_urls": false,
+	"observability": {
+		"enabled": true
+	},
+	"triggers": {
+		"crons": ["0 8 * * *", "0 9 * * *"]
+	},
+	"vars": {
+		"GITHUB_REPO": "rogerio7RM/psi",
+		"WORKFLOW_FILE": "morning-brief-auto-website.yml",
+		"TARGET_HOUR_MADRID": "10"
+	}
+}
