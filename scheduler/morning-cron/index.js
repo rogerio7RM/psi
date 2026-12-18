@@ -34,7 +34,7 @@ async function dispatch(env) {
 	throw new Error('Morning Brief dispatch failed');
 }
 
-// Crons run at 08:00 and 09:00 UTC (10:00 Madrid in summer / winter); only the one that is 10:00 in Madrid dispatches.
+// Crons run Mon-Fri at 08:00 and 09:00 UTC (10:00 Madrid in summer / winter); only the one that is 10:00 in Madrid dispatches.
 export default {
 	async scheduled(controller, env, ctx) {
 		const when = new Date(controller.scheduledTime);

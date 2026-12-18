@@ -3,7 +3,7 @@ on:
   schedule:
     # Primary trigger is the Cloudflare Worker psi-morning-cron (scheduler/morning-cron), which dispatches at 10:00 Madrid.
     # GitHub's schedule runs hours late for this repo; it stays only as a backup and skips if today's edition exists.
-    - cron: '0 10 * * *'
+    - cron: '0 10 * * 1-5' # weekdays only
       timezone: 'Europe/Madrid'
   workflow_dispatch:
     inputs:

@@ -9,7 +9,7 @@
 		"enabled": true
 	},
 	"triggers": {
-		"crons": ["0 8 * * *", "0 9 * * *"]
+		"crons": ["0 8 * * MON-FRI", "0 9 * * MON-FRI"]
 	},
 	"vars": {
 		"GITHUB_REPO": "rogerio7RM/psi",
