@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 2,
+  "date": "261221",
+  "kind": "morning",
+  "label": "Morning Brief · 21/12/2026 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2026-12-21T17:00:40.054Z",
+  "summary": "As altas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em NASDAQ-100 FUTUROS. O calendário corporativo coloca High Templar Tech Limited (HTT) e Apartment Investment and Management Company (AIV) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "+0,29%"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "-0,32%"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "+0,21%"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "+0,16%"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "NASDAQ-100 FUTUROS apresenta queda e o movimento mais intenso entre os contratos acompanhados. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca High Templar Tech Limited (HTT), Apartment Investment and Management Company (AIV), Lotus Technology Inc. (LOT). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Juros e inflação",
+      "number": "Destaque 3",
+      "reason": "Juros e inflação",
+      "impact": "Juros e inflação aparecem entre os temas do noticiário. Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "No recorte coletado em 21/12/2026, às 18:00 de Madrid, os contratos indicavam: S&P 500 FUTUROS em alta de 0,29%; NASDAQ-100 FUTUROS em queda de 0,32%; DOW JONES FUTUROS em alta de 0,21%; RUSSELL 2000 FUTUROS em alta de 0,16%.",
+        "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "Alphabet aparecem no noticiário acompanhado.",
+        "Notícias dessas empresas podem concentrar atenção em seus setores.",
+        "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 21/12/2026: High Templar Tech Limited (HTT; horário não informado); Apartment Investment and Management Company (AIV; horário não informado); Lotus Technology Inc. (LOT; horário não informado).",
+        "Previstos para 22/12/2026: BHP Group Limited (BHP; horário não informado); Paychex, Inc. (PAYX; antes da abertura; EPS esperado: $1.29); KB Home (KBH; após o fechamento; EPS esperado: $1.19).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "Juros e inflação aparecem entre os temas do noticiário.",
+        "Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, High Templar Tech Limited (HTT) e Apartment Investment and Management Company (AIV) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "PrimeXBT: Micron shares slide 1.9% as Argus cuts price target to $1,200 - PrimeXBT — https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2pHSFNDWnVBdW1tYmZDb1preDEwR2t3alN2VFEwQ3NqbDBCMUI3aExxeWFRaGltdmxqQTZGOGNMZUVvUHhfVF9jcV9UR2s2dXFKYkdzLU9KbGRQemVXdWlEUWxocXE4bWc2VzhiM3NiUWJJTWVCYVJLVERDNEJPTlE5NTdMU0F0blpKT1NR?oc=5",
+    "Peradaban.id: Nasdaq Rally Faces Pressure From Rising Rate Expectations - Peradaban.id — https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GTGFobmd5UWR2MWt4SEw4UUlIR3hRZ09ZRGRnYlZkUGs3TmgyQkppTVRUMnFQSjF4RldTb1RBWHc1LWpfRUVGQ0VwZTFZaDlGNWlqaDZBeU9ocXpOU1RV?oc=5",
+    "PrimeXBT: Alphabet Shares Rise 3.8% Premarket on Gemini Helium Launch and US Army Cloud Deal - PrimeXBT — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbW9JTkZOUDNYTTJlNlBJLWNZQXExU25FdWY4N29zTlBRbFAyRWxxUlV0X3FCSFIzcEJqZFo5S3NoQjRIQ2szRmQ4Z3ZCOFRxdkJYOXZ6d1o0Y1FnbmhwZE0wLUE2dFJhcWVvYmVxZHhxbnNMa1ZSYk0tdEpkRDBPQ1dBYzNoUXlnelhERUx4UldwYktPeVN3NGkxSmFvcTlqMDdfR000aDBZOEU?oc=5",
+    "Yahoo Finance UK: Earnings calendar for: - Yahoo Finance UK — https://news.google.com/rss/articles/CBMilgFBVV95cUxNYzVTMnRnOFUwNkFHYjdKdzdkM3pxRjMxckJfMll3T1MwMTltVktHaEk4RXZramM3bDd0c1hRSjBOUHRldTVqcldWNmFkT0dpeGZzS1JyZVJpdFVQZzM2WTFacFVuV1pFWG9HLTFPQ2JiR09EazBfSG1EUndXSXFOYW0zcnpJejhxVnBtV2tHUVBwWkhLTHc?oc=5",
+    "Yahoo! Finance Canada: Earnings Calendar for: - Yahoo! Finance Canada — https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3FaUlVCUmdOdXVrb1RFMDJVZGMzVE1fZGVLQmZka3pRZDFIcUdJbHpITGh3NzJzQWJjakx2c3lUWTAtUktUSnBRVllJMnlRU3EyRXBrQ2xKcnJRa1I3UndfV3hpdHdiOTNfbnNOMGNXUVBTYUpuUjJpY1ppU0lRbzE0VlJIQ2J3Rm9PR1c1cnBOVkRnZkE?oc=5",
+    "Yahoo Finance: Earnings Calendar for: - Yahoo Finance — https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWd4b3B2Mk5IMkh6bFBld3dCbjhueDJyLXJUeFBtbTRuMDNFV2RoRTB2cENCYzNtQ3FvakppRUUtRi1NUTRHN3k2Q3ROMU1lTTRWekgyb1daUXNOTHphRnlZMlJHWTZxSTZPSllKcEVVUmZsbEtkWWxjNjRENF9XU014QUlxR1V2LV9GN0IxU3hMQQ?oc=5",
+    "CNBC: 10-year Treasury retakes 5%. Here’s why it’s rising before the holidays — https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+    "CNBC: Capital One to buy Cars.com for about $993 million — https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+    "CNBC: SpaceX shares hit Trump Accounts on Monday, earlier than expected — https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+    "Yahoo Finance: QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield — https://247wallst.com/investing/2026/12/21/qqq-just-added-kimberly-clark-a-diaper-stock-with-a-5-yield/?.tsrc=rss",
+    "Yahoo Finance: Everyone Knows SPY. The Second ETF Ever Launched Has Returned More Than 1,100% Over the Past 27 Years, Yet Few Investors Talk About It — https://247wallst.com/investing/etf/2026/12/21/everyone-knows-spy-the-second-etf-ever-launched-has-returned-more-than-1100-over-the-past-27-years-yet-few-investors-talk-about-it/?.tsrc=rss",
+    "Yahoo Finance: VGK's 9.5% Fall Was Mostly The Dollar — https://www.trefis.com/stock/vgk/articles/636996/vgk-lost-94-900-per-1-million-aug-25-to-dec-11-68-300-was-the-dollar/2026-12-21?.tsrc=rss",
+    "Nasdaq — balanços previstos 2026-12-21 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-21",
+    "Nasdaq — balanços previstos 2026-12-22 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-22",
+    "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
+    "Yahoo Finance — NASDAQ-100 FUTUROS — https://finance.yahoo.com/quote/NQ%3DF/",
+    "Yahoo Finance — DOW JONES FUTUROS — https://finance.yahoo.com/quote/YM%3DF/",
+    "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2026-12-21T17:00:39.633Z",
+  "editorialMethod": "structured-no-ai"
+}
