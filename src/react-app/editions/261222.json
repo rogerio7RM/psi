@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 2,
+  "date": "261222",
+  "kind": "morning",
+  "label": "Morning Brief · 22/12/2026 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2026-12-22T09:01:19.832Z",
+  "summary": "As quedas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em NASDAQ-100 FUTUROS. O calendário corporativo coloca BHP Group Limited (BHP) e Paychex, Inc. (PAYX) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "-0,26%"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "-1,03%"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "+0,25%"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "-0,12%"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "NASDAQ-100 FUTUROS apresenta queda e o movimento mais intenso entre os contratos acompanhados. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca BHP Group Limited (BHP), Paychex, Inc. (PAYX), KB Home (KBH). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Juros e inflação",
+      "number": "Destaque 3",
+      "reason": "Juros e inflação",
+      "impact": "Juros e inflação aparecem entre os temas do noticiário. Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "No recorte coletado em 22/12/2026, às 10:01 de Madrid, os contratos indicavam: S&P 500 FUTUROS em queda de 0,26%; NASDAQ-100 FUTUROS em queda de 1,03%; DOW JONES FUTUROS em alta de 0,25%; RUSSELL 2000 FUTUROS em queda de 0,12%.",
+        "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "Nvidia aparecem no noticiário acompanhado.",
+        "Notícias dessas empresas podem concentrar atenção em seus setores.",
+        "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 22/12/2026: BHP Group Limited (BHP; horário não informado); Paychex, Inc. (PAYX; antes da abertura; EPS esperado: $1.29); KB Home (KBH; após o fechamento; EPS esperado: $1.19).",
+        "Previstos para 23/12/2026: CN Healthy Food Tech Group Corp. (UCFI; horário não informado); China Automotive Systems, Inc. (CAAS; horário não informado); Scienjoy Holding Corporation (SJ; horário não informado).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "Juros e inflação aparecem entre os temas do noticiário.",
+        "Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, BHP Group Limited (BHP) e Paychex, Inc. (PAYX) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "Forex.com: S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline - Forex.com — https://news.google.com/rss/articles/CBMizgFBVV95cUxQelNYcjNzOXdtZnhBVHJodThvMkY3Q204Q1hLYk5MVU5tRTVhSjY4bkJja0huSlY4aHBUMjZzeGZwWXI0Y2lPRmpkanpWUjdmUGRNUV9oVURHLUVIS2FLOEk4RVllaWNhS3RqMnhUTVZXZm1xN0JCY1BGTnJlbDRMMjNzYVFsdlFUZEhiVXpveU5lTlNDVnVpQ3ZHd2U4Xzg1ZV9XbDlyVkdhbzNQR0t0VERrbzQyNm9DY2xZLW15MWZpY0VoR0NkSzZhVTRKZw?oc=5",
+    "Forex.com: Nasdaq 100 forecast: What does today’s CPI mean for US stocks? - Forex.com — https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXJ1bE1mT1Q5bmJ3bUFZZWc4RlJ6eHhUOWVMYW9LUmM1VzJDcGI1SE1jQlpEVFdNT3RMUjBuOFBlbnY0Ui1CdXlGTGpJUmdISE9WVjNFUzRXeVBrcFZyYTlzblFlRkt1M2ItdVZFOGFqTVNSOS0xMWhFcXFqMm11TUJmM0FCNk5jMkZia25rYTZrdUk0a2NpQWxqRUJaSmV5ZFZLRlJ1cVFtVzA?oc=5",
+    "Yahoo Finance: META_TITLE_QUOTE - Yahoo Finance — https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+    "Yahoo Finance: Earnings Calendar for: - Yahoo Finance — https://news.google.com/rss/articles/CBMiakFVX3lxTE5acVU2RHZkdXN3X2FYemR1dnNDYU1HTk1uenR0TTlaUVlyY2pDMmhBZ2kwbkxNYWlQQXN4Q3JEWGVxaU1fWWRuYjJYTS1lOFplbkM4S242M2xhVWlZSmM2M3BJXzcwanY1TUE?oc=5",
+    "Yahoo Finance UK: Earnings calendar for: - Yahoo Finance UK — https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTWVZaGU1QVd1dmZkbTVGVEpOOW1ZLUlZNjJJLWdqNFRobkVSR0tSdlM4bGswLW00emlpV3NGZ3pObEdIdDQtaGNuODVOT0t5dGc2ZFNadEpValRfbkdxelRIN2ZTMzJISEVfdG5R?oc=5",
+    "Yahoo! Finance Canada: Earnings Calendar for: - Yahoo! Finance Canada — https://news.google.com/rss/articles/CBMibkFVX3lxTE9rNGQ1UEN5dm1IdXhzS21fUlZ0QUdtZ0h1bHdGMVJUOFo3WGFJY01MczBCTzh0Mi1JaUQ1enhSSUVzWVV2WG9BYk54SU1ZYVoySmFuV2gxTzZjRkpVaWk4b3ZTSGoyQzB6Snk4MGhR?oc=5",
+    "CNBC: 10-year yield remains above 5% as investors look ahead to a key inflation gauge — https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+    "CNBC: ASML shares fall 3% after House passes bill tightening AI export controls — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "CNBC: SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion — https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+    "Yahoo Finance: S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus — https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+    "Yahoo Finance: Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’ — https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj?.tsrc=rss",
+    "Yahoo Finance: He’s Gen X and Has Survived Three Market Crashes, So at 58 He Keeps His $800,000 401(k) in Cash. Playing It Safe Costs Him About $308,000 Before He Even Retires — https://247wallst.com/personal-finance/2026/12/21/hes-gen-x-and-has-survived-three-market-crashes-so-at-58-he-keeps-his-800000-401k-in-cash-playing-it-safe-costs-him-about-308000-before-he-even-retires/?.tsrc=rss",
+    "Nasdaq — balanços previstos 2026-12-22 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-22",
+    "Nasdaq — balanços previstos 2026-12-23 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-23",
+    "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
+    "Yahoo Finance — NASDAQ-100 FUTUROS — https://finance.yahoo.com/quote/NQ%3DF/",
+    "Yahoo Finance — DOW JONES FUTUROS — https://finance.yahoo.com/quote/YM%3DF/",
+    "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2026-12-22T09:01:19.384Z",
+  "editorialMethod": "structured-no-ai"
+}
