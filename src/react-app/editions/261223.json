@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 2,
+  "date": "261223",
+  "kind": "morning",
+  "label": "Morning Brief · 23/12/2026 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2026-12-23T09:01:16.114Z",
+  "summary": "As altas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em DOW JONES FUTUROS. O calendário corporativo coloca CN Healthy Food Tech Group Corp. (UCFI) e China Automotive Systems, Inc. (CAAS) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "+0,12%"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "+0,03%"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "+0,23%"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "+0,16%"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "DOW JONES FUTUROS apresenta alta e o movimento mais intenso entre os contratos acompanhados. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca CN Healthy Food Tech Group Corp. (UCFI), China Automotive Systems, Inc. (CAAS), Scienjoy Holding Corporation (SJ). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Amplitude do movimento",
+      "number": "Destaque 3",
+      "reason": "Amplitude do movimento",
+      "impact": "O comportamento dos futuros e as perspectivas de lucro orientam a leitura do início do pregão. A concentração de um movimento em poucos nomes merece ser distinguida de uma mudança mais ampla no apetite por risco."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "No recorte coletado em 23/12/2026, às 10:01 de Madrid, os contratos indicavam: S&P 500 FUTUROS em alta de 0,12%; NASDAQ-100 FUTUROS em alta de 0,03%; DOW JONES FUTUROS em alta de 0,23%; RUSSELL 2000 FUTUROS em alta de 0,16%.",
+        "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "Nvidia aparecem no noticiário acompanhado.",
+        "Notícias dessas empresas podem concentrar atenção em seus setores.",
+        "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 23/12/2026: CN Healthy Food Tech Group Corp. (UCFI; horário não informado); China Automotive Systems, Inc. (CAAS; horário não informado); Scienjoy Holding Corporation (SJ; horário não informado).",
+        "Previstos para 24/12/2026: Hub Group, Inc. (HUBG; horário não informado; EPS esperado: $0.26); Achieve Life Sciences, Inc. (QUIT; horário não informado; EPS esperado: ($0.17)); Uxin Limited (UXIN; horário não informado).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "O comportamento dos futuros e as perspectivas de lucro orientam a leitura do início do pregão.",
+        "A concentração de um movimento em poucos nomes merece ser distinguida de uma mudança mais ampla no apetite por risco."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, CN Healthy Food Tech Group Corp. (UCFI) e China Automotive Systems, Inc. (CAAS) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "Yahoo Finance UK: Earnings calendar for: - Yahoo Finance UK — https://news.google.com/rss/articles/CBMibkFVX3lxTE9qUGlZYnl2c3Y1VW1KZzJyQ3c5Q0VKemxTajk1Uk5KY3JpRjRoMXlCOV91MjVnclMzZWRUWXVhdlhVeUZGV2RIM3hYZkl6QnVtbHVXeEk0TjdoTmJLMU1SYnF5T2FyUmNOd0pPRjRR?oc=5",
+    "Yahoo! Finance Canada: Earnings Calendar for: - Yahoo! Finance Canada — https://news.google.com/rss/articles/CBMibkFVX3lxTE9uT3dqMjg1VVVxbk5vbFFJR2NNVE00RFlBTnpmLTFncFVkSl9ZLXRscmx6V1hXSXcwdUFUWXNyYm9hem9nenFtUGVPaFBEaXY4Z2gxVVNTMmZrcmdaZF85cTJIRnk5Uzc4ajNEVW13?oc=5",
+    "CNBC: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker — https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+    "CNBC: America's relationships and global order will be tested in 2027's electoral supercycle — https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+    "CNBC: Japan’s megabanks are betting billions on India’s credit boom — https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+    "Yahoo Finance: S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus — https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
+    "Yahoo Finance: Is $2 Million Enough To Retire At 65? — https://www.trefis.com/stock/spy/articles/637751/is-2-million-enough-to-retire-at-65/2026-12-22?.tsrc=rss",
+    "Yahoo Finance: Three 401(k) Rollover Choices That Are Hard To Undo — https://www.trefis.com/stock/qqq/articles/637754/moving-your-401-k-three-choices-that-are-hard-to-undo/2026-12-22?.tsrc=rss",
+    "Nasdaq — balanços previstos 2026-12-23 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-23",
+    "Nasdaq — balanços previstos 2026-12-24 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-24",
+    "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
+    "Yahoo Finance — NASDAQ-100 FUTUROS — https://finance.yahoo.com/quote/NQ%3DF/",
+    "Yahoo Finance — DOW JONES FUTUROS — https://finance.yahoo.com/quote/YM%3DF/",
+    "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2026-12-23T09:01:15.587Z",
+  "editorialMethod": "structured-no-ai"
+}
