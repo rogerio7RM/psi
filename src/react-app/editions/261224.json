@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 2,
+  "date": "261224",
+  "kind": "morning",
+  "label": "Morning Brief · 24/12/2026 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2026-12-24T09:01:15.027Z",
+  "summary": "As altas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em DOW JONES FUTUROS. O calendário corporativo coloca Hub Group, Inc. (HUBG) e Achieve Life Sciences, Inc. (QUIT) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "+0,17%"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "+0,16%"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "+0,25%"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "+0,23%"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "DOW JONES FUTUROS apresenta alta e o movimento mais intenso entre os contratos acompanhados. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca Hub Group, Inc. (HUBG), Achieve Life Sciences, Inc. (QUIT), Uxin Limited (UXIN). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Juros e inflação",
+      "number": "Destaque 3",
+      "reason": "Juros e inflação",
+      "impact": "Juros e inflação aparecem entre os temas do noticiário. Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "No recorte coletado em 24/12/2026, às 10:01 de Madrid, os contratos indicavam: S&P 500 FUTUROS em alta de 0,17%; NASDAQ-100 FUTUROS em alta de 0,16%; DOW JONES FUTUROS em alta de 0,25%; RUSSELL 2000 FUTUROS em alta de 0,23%.",
+        "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "Nvidia aparecem no noticiário acompanhado.",
+        "Notícias dessas empresas podem concentrar atenção em seus setores.",
+        "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 24/12/2026: Hub Group, Inc. (HUBG; horário não informado; EPS esperado: $0.26); Achieve Life Sciences, Inc. (QUIT; horário não informado; EPS esperado: ($0.17)); Uxin Limited (UXIN; horário não informado).",
+        "Previstos para 25/12/2026: American Resources Corporation (AREC; horário não informado; EPS esperado: ($0.10)); Sidus Space, Inc. (SIDU; horário não informado); Outlook Therapeutics, Inc. (OTLK; horário não informado; EPS esperado: ($0.08)).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "Juros e inflação aparecem entre os temas do noticiário.",
+        "Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, Hub Group, Inc. (HUBG) e Achieve Life Sciences, Inc. (QUIT) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "www.stonex.com: S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - www.stonex.com — https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU3V4cXdsRU9fRzNKeHIzMkZtT1RBdGZZRTlIc0owb2YxQ3lOY0MtdDVCbkhFaFRyRS1GMWFoZUlQRU1UUFEyVnpXMUFtREJtS1BOM2poeFhESG9GcF9oSXhVM3NLZlBBc1dSSGlVV3hSSUc4a1RWRExKYVlfTTd0dWw2NVE0VkxfNGVMNm5RLWcteGNDai1nRG9JRTl0OVdiMFpuX3dnTklieXV1Rjd6QkxrdnBPRlJSeGtIY1N5cGJDUQ?oc=5",
+    "FXEmpire: Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High - FXEmpire — https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWk2S2t1TzBGQjVCQlUwY2ZKdDFFaVN0VENhbmEwU1BrcDJvcjQ3QUZQY2tkcW5GbFlpNU84cGRrM084LTJqb0p4ZTFKU1lLY0NPbUh0azNwUlZmZWtGcG1QdXlGLXBxVTREOXZ3VTU5QmhlT3VQSVFNZ2xiY1hTNW1OZ243T01YSS1PdEZMOV82djdMTHV5bjhpekYyZmR2T3U3czlseHhrUkF2UzZyYURnR3psMi1OTmVR?oc=5",
+    "TipRanks: U.S. Stocks Edge Higher as Traders Digest 3.8% November PCE Inflation - TipRanks — https://news.google.com/rss/articles/CBMingFBVV95cUxQUjZScE1Ja1IwS2RRRmIzb2FjLVY3X1dRbjZlYWV1UTFWR285Z3VBRkhZMmVkYkJyd1NrQllxcG9la05rUk43STZRRnkwdXNKamhBbFc2ZFZzcmFicXJXMmtLOHVLdTBVaW5DcjJoanVCVDFaV2VIeG9ENjJiTWdNOEdYRDhlM0dwem9zV0RRWVp5T0JfUWFWcF84QUJhZw?oc=5",
+    "CNBC: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 — https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+    "CNBC: The controversial Rosebank oil field in Britain highlights a global energy tension — https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+    "CNBC: AI is accelerating cyberattacks — experts warn of even more damage in 2027 — https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+    "Yahoo Finance: IRA, Roth Or Brokerage: Which To Tap First In Retirement? — https://www.trefis.com/stock/spy/articles/638136/ira-roth-or-brokerage-which-to-tap-first-in-retirement/2026-12-23?.tsrc=rss",
+    "Yahoo Finance: KB Home Stock Is Back at 2023 Prices After Earnings. Is It Time to Buy the Dip? — https://247wallst.com/investing/2026/12/23/kb-home-stock-is-back-at-2023-prices-after-earnings-is-it-time-to-buy-the-dip/?.tsrc=rss",
+    "Yahoo Finance: 2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off — https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "Nasdaq — balanços previstos 2026-12-24 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-24",
+    "Nasdaq — balanços previstos 2026-12-25 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-25",
+    "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
+    "Yahoo Finance — NASDAQ-100 FUTUROS — https://finance.yahoo.com/quote/NQ%3DF/",
+    "Yahoo Finance — DOW JONES FUTUROS — https://finance.yahoo.com/quote/YM%3DF/",
+    "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2026-12-24T09:01:14.640Z",
+  "editorialMethod": "structured-no-ai"
+}
