@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "date": "261225",
+  "kind": "morning",
+  "label": "Morning Brief · 25/12/2026 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2026-12-25T09:01:15.171Z",
+  "summary": "O foco antes da abertura está na reação às notícias e nas perspectivas de lucro. O calendário corporativo coloca Sidus Space, Inc. (SIDU) e Outlook Therapeutics, Inc. (OTLK) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "—"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "—"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "—"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "—"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "A comparação entre os principais futuros ajuda a distinguir um movimento amplo de uma mudança concentrada em poucos setores. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca Sidus Space, Inc. (SIDU), Outlook Therapeutics, Inc. (OTLK), Permianville Royalty Trust (PVL). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Amplitude do movimento",
+      "number": "Destaque 3",
+      "reason": "Amplitude do movimento",
+      "impact": "O comportamento dos futuros e as perspectivas de lucro orientam a leitura do início do pregão. A concentração de um movimento em poucos nomes merece ser distinguida de uma mudança mais ampla no apetite por risco."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "O comportamento dos futuros antes da abertura ajuda a avaliar o apetite por risco.",
+        "Juros, notícias corporativas e expectativas econômicas podem alterar esse quadro até o início do pregão à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "As notícias corporativas podem produzir movimentos distintos entre empresas do mesmo setor.",
+        "A leitura do pré-mercado exige separar a reação a fatos específicos de uma mudança geral no apetite por risco."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 25/12/2026: Sidus Space, Inc. (SIDU; horário não informado); Outlook Therapeutics, Inc. (OTLK; horário não informado; EPS esperado: ($0.08)); Permianville Royalty Trust (PVL; horário não informado).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "O comportamento dos futuros e as perspectivas de lucro orientam a leitura do início do pregão.",
+        "A concentração de um movimento em poucos nomes merece ser distinguida de uma mudança mais ampla no apetite por risco."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, Sidus Space, Inc. (SIDU) e Outlook Therapeutics, Inc. (OTLK) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "CNBC: Copper faces a $332 billion mining investment gap even as prices slide — https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+    "CNBC: UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says — https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+    "CNBC: Business is booming in the year-round Christmas town — https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+    "Yahoo Finance: S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus — https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+    "Yahoo Finance: Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip? — https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/?.tsrc=rss",
+    "Yahoo Finance: Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend — https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html?.tsrc=rss",
+    "Nasdaq — balanços previstos 2026-12-25 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-25"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2026-12-25T09:01:14.687Z",
+  "editorialMethod": "structured-no-ai"
+}
