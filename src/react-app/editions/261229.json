@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 2,
+  "date": "261229",
+  "kind": "morning",
+  "label": "Morning Brief · 29/12/2026 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2026-12-29T09:01:11.855Z",
+  "summary": "As quedas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em RUSSELL 2000 FUTUROS. O calendário corporativo coloca BHP Group Limited (BHP) e Driven Brands Holdings Inc. (DRVN) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "-0,01%"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "+0,11%"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "-0,22%"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "-0,25%"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "RUSSELL 2000 FUTUROS apresenta queda e o movimento mais intenso entre os contratos acompanhados. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca BHP Group Limited (BHP), Driven Brands Holdings Inc. (DRVN), Bright Minds Biosciences Inc. (DRUG). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Juros e inflação",
+      "number": "Destaque 3",
+      "reason": "Juros e inflação",
+      "impact": "Juros e inflação aparecem entre os temas do noticiário. Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "No recorte coletado em 29/12/2026, às 10:01 de Madrid, os contratos indicavam: S&P 500 FUTUROS em queda de 0,01%; NASDAQ-100 FUTUROS em alta de 0,11%; DOW JONES FUTUROS em queda de 0,22%; RUSSELL 2000 FUTUROS em queda de 0,25%.",
+        "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "Nvidia, AMD aparecem no noticiário acompanhado.",
+        "Notícias dessas empresas podem concentrar atenção em seus setores.",
+        "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 29/12/2026: BHP Group Limited (BHP; horário não informado); Driven Brands Holdings Inc. (DRVN; horário não informado; EPS esperado: $0.26); Bright Minds Biosciences Inc. (DRUG; horário não informado; EPS esperado: ($0.79)).",
+        "Previstos para 30/12/2026: CN Healthy Food Tech Group Corp. (UCFI; horário não informado); Taylor Devices, Inc. (TAYD; horário não informado; EPS esperado: $0.88); China Automotive Systems, Inc. (CAAS; horário não informado).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "Juros e inflação aparecem entre os temas do noticiário.",
+        "Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, BHP Group Limited (BHP) e Driven Brands Holdings Inc. (DRVN) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "Forex.com: Trading the S&P 500 - Forex.com — https://news.google.com/rss/articles/CBMibEFVX3lxTE5vZ1ZZLTM5Y3l2N3RNNEZTMzRGTVFQVXJFRkZPc3VmNWk4dkx0ZEZyVzZMU09MQXBJU3Z5U1RROVYwUGtSa3E0NE1ueUZQNzBHb0VOYUNwZUhZMS1sb0FSYUU2TDJvWkpIX2FKRg?oc=5",
+    "Forex.com: S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - Forex.com — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDl0RVd4azJla0wzbTNPN2FnVXZFN2ZTTzhneHMzRUxWbkZTc2NnN2lZQkJva0syemlEWHlKNXZQRElOcEhIaHktMW9yZ3VWQlByU0pqdTNMbWxWTGRzZmdiUVFJV1FsV3VBUkp3NTYydFg3dGF4czNPT0drcG9yUmVXZFRUdXo1cVNKeVJkN3FybHY4amE0ZEtHUWNac1M5V1d1NXBsTmtBNmFrV29VSy1wNFp5eUxxVGRMNlJUMUQ?oc=5",
+    "Yahoo Finance: Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance — https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
+    "TipRanks: FARMSCO Announces ₩24,000,000,000 Debt Guarantee for Hana Bank Borrowers, 2026-12-29 to 2027-12-29 - TipRanks — https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeWhyRHBBcmFldDYyajZmWWN3UFhGMWs5RXlJSjR0aWhyNnlueGlTTWJaVHNKYzd1UHZVNi1qV0gtWURnblhpQzlrT05lajdCVHRCeVNldmozUllyU1pLSUs0MUxMVXJLWkNzT1A5ZXRFUFJNRUNoRWtGazlhclpsZ0x2dXJKU1JVdFRIYTFXVlkxZUdVUEdSVUxpdl8ya1dEMU84LXduZi1qWmZiWGlYaTdkZ3l4LVZYcHBvY3hkVVJOWTAtMklHWkVYOXNjU3Z3a25qWUpocVNVM2QtaUE?oc=5",
+    "Yahoo Finance UK: Earnings calendar for: - Yahoo Finance UK — https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjdxQWNLUlljRjVzQXVBSHpMM2NORUN3OWZoNWZTVmxOZkR2bWtaWGZPdWdBTS1vYzV5M0w2MHAySFUxYVJvT1lVY3VUWkJtN2dfMS1QT3VFaWRwMHJKTWcyMDhOLVZPcGZvdmlObDgwYUVIVHowUUs5Q245TmxLdnBVQTc2M2gzNkpMRFdlU25LdXlxRGc?oc=5",
+    "Yahoo! Finance Canada: Earnings Calendar for: - Yahoo! Finance Canada — https://news.google.com/rss/articles/CBMibkFVX3lxTFBvSENpSmJlMUY3ZFpBSGRkLUtQTEVZR3ktOFI1dVg5QVM2cEtyT1RZc1lwS1EwR25zcS1rU2Z3ZW15UGpwbXJEY0U2ZHNDNUtzcmRJUmEwcWVmYmx1cnVSYktISVNBNkdxUlk4bm53?oc=5",
+    "CNBC: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island — https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+    "CNBC: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets — https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+    "CNBC: Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks — https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+    "Yahoo Finance: S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus — https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
+    "Yahoo Finance: The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money — https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/?.tsrc=rss",
+    "Yahoo Finance: Home Depot or Lowe’s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade — https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/?.tsrc=rss",
+    "Nasdaq — balanços previstos 2026-12-29 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-29",
+    "Nasdaq — balanços previstos 2026-12-30 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-30",
+    "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
+    "Yahoo Finance — NASDAQ-100 FUTUROS — https://finance.yahoo.com/quote/NQ%3DF/",
+    "Yahoo Finance — DOW JONES FUTUROS — https://finance.yahoo.com/quote/YM%3DF/",
+    "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2026-12-29T09:01:11.418Z",
+  "editorialMethod": "structured-no-ai"
+}
