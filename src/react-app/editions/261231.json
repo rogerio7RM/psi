@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 2,
+  "date": "261231",
+  "kind": "morning",
+  "label": "Morning Brief · 31/12/2026 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2026-12-31T09:01:21.808Z",
+  "summary": "As quedas predominam entre os contratos futuros acompanhados no recorte da manhã. O movimento mais intenso aparece em RUSSELL 2000 FUTUROS. O calendário corporativo coloca Hub Group, Inc. (HUBG) e Achieve Life Sciences, Inc. (QUIT) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "-1,24%"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "-1,11%"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "-1,39%"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "-1,93%"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "RUSSELL 2000 FUTUROS apresenta queda e o movimento mais intenso entre os contratos acompanhados. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca Hub Group, Inc. (HUBG), Achieve Life Sciences, Inc. (QUIT), Uxin Limited (UXIN). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Juros e inflação",
+      "number": "Destaque 3",
+      "reason": "Juros e inflação",
+      "impact": "Juros e inflação aparecem entre os temas do noticiário. Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "No recorte coletado em 31/12/2026, às 10:01 de Madrid, os contratos indicavam: S&P 500 FUTUROS em queda de 1,24%; NASDAQ-100 FUTUROS em queda de 1,11%; DOW JONES FUTUROS em queda de 1,39%; RUSSELL 2000 FUTUROS em queda de 1,93%.",
+        "São variações aproximadas de futuros, sujeitas a mudanças antes da abertura do mercado à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "Nvidia, Microsoft, Alphabet aparecem no noticiário acompanhado.",
+        "Notícias dessas empresas podem concentrar atenção em seus setores.",
+        "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 31/12/2026: Hub Group, Inc. (HUBG; horário não informado; EPS esperado: $0.26); Achieve Life Sciences, Inc. (QUIT; horário não informado; EPS esperado: ($0.17)); Uxin Limited (UXIN; horário não informado).",
+        "Previstos para 01/01/2027: Sidus Space, Inc. (SIDU; horário não informado); Outlook Therapeutics, Inc. (OTLK; horário não informado; EPS esperado: ($0.08)); Permianville Royalty Trust (PVL; horário não informado).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "Juros e inflação aparecem entre os temas do noticiário.",
+        "Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, Hub Group, Inc. (HUBG) e Achieve Life Sciences, Inc. (QUIT) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "Investor's Business Daily: Stock Market Today: Stock Market News And Analysis - Investor's Business Daily — https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdGl1MmxTM2JJa2pLNlFSWVhuZUd1ekRIeVpDcGVqckVJcloxaWlnRHJ3b0hqb291NXk4dlo0SmRQNlhDaGpubDh6ZWNTUHZiYVhjOVJINUxSYXE0NHRiNVE2OW51R2h4N1daaXRIdzVBR1UxT0g4?oc=5",
+    "www.stonex.com: S&P 500 Forecast: SPX rises after Oracle earnings & mixed PPI data - www.stonex.com — https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZlVCamRQM0I1VkU3S2F3SkJaYnBnZ2VvQncza0F4YjIwWE53UXFIQnU0RlFvOEc4Z1N5MnptNzdRUFVMNWpHWUZDOFZNSVRPWWZIcHdGOUVXUkJ0cXVmOWdVLTdEUEVZMndMNkFSbi1TaFNjWk9wLU9aeVBXQ3FPcEJYMkdFb1cyVUxVSzMwWm1kaWFfemF6bDJhTXhpTG1rMm9VLWw4NlRfWE5SNUYzM0tEU2h3RTJR?oc=5",
+    "TipRanks: Morning Movers: SharonAI jumps following compute capacity pact - TipRanks — https://news.google.com/rss/articles/CBMisAFBVV95cUxOMnFuWU14bTdSSWszZmJpb09EQlJ5TjB3YzNtM3hfQjNTV1RsMmo3UXU1bHk3cV9HbE9CUmlRS21hYWpOdGNzZHl0cklqR0VQNzRScVVfT25OUkJyRE9tT3l2VFh5c2pQMWVXQ0lFeXB5RnB4djNQQ083NThZTHdmWS1BWUQ1Sk9UMXdPZEJhdXd5QzR2RkZiSkJMV0xKclJmcy1tU0FrenNITVRWUEo1Sg?oc=5",
+    "Yahoo Finance UK: Earnings calendar for: - Yahoo Finance UK — https://news.google.com/rss/articles/CBMibkFVX3lxTE96d1pSVGRETzh1dWY0aTdSZGtCMUg3RUpKWlFIdFlJU1VHU3pYcEhxbldteDN0MG5Yck5weWlUVGY2V1l1UGxBM2NYaGxvcG1HYXA2VllKeDVFcmxaUnd4LXJMU1hFeUJzLVpFcm5B?oc=5",
+    "Yahoo! Finance Canada: Earnings Calendar for: - Yahoo! Finance Canada — https://news.google.com/rss/articles/CBMibkFVX3lxTFBtNC10TllmR1A0UHY5SF9oWXl4OXNkcW9idWFMNF9nb3oyejRkcE1saFZSdFFSVzFSYS14NEE3WWFGandQdzhxeTdfckI2S2FIR2R3QnFmMW8xRTZoWjJZTXdxdUY5UG03c0VOSXdR?oc=5",
+    "CNBC: Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years — https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "CNBC: Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs — https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+    "CNBC: China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says — https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+    "Yahoo Finance: S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus — https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
+    "Yahoo Finance: Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders — https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html?.tsrc=rss",
+    "Yahoo Finance: If I Only Had $100 per Month to Invest, Here's the ETF I'd Buy Without a Second Thought — https://www.fool.com/investing/2026/12/30/if-i-only-had-usd100-per-month-to-invest-here-s-the-etf-i-d-buy-without-a-second-thought/?.tsrc=rss",
+    "Nasdaq — balanços previstos 2026-12-31 — https://www.nasdaq.com/market-activity/earnings?date=2026-12-31",
+    "Nasdaq — balanços previstos 2027-01-01 — https://www.nasdaq.com/market-activity/earnings?date=2027-01-01",
+    "Yahoo Finance — S&P 500 FUTUROS — https://finance.yahoo.com/quote/ES%3DF/",
+    "Yahoo Finance — NASDAQ-100 FUTUROS — https://finance.yahoo.com/quote/NQ%3DF/",
+    "Yahoo Finance — DOW JONES FUTUROS — https://finance.yahoo.com/quote/YM%3DF/",
+    "Yahoo Finance — RUSSELL 2000 FUTUROS — https://finance.yahoo.com/quote/RTY%3DF/"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2026-12-31T09:01:21.421Z",
+  "editorialMethod": "structured-no-ai"
+}
