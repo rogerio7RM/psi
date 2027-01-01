@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 2,
+  "date": "270101",
+  "kind": "morning",
+  "label": "Morning Brief · 01/01/2027 · Dados indicativos",
+  "title": "WALL STREET ANTES DA ABERTURA",
+  "updatedAtMadrid": "2027-01-01T09:01:09.380Z",
+  "summary": "O foco antes da abertura está na reação às notícias e nas perspectivas de lucro. O calendário corporativo coloca Sidus Space, Inc. (SIDU) e Outlook Therapeutics, Inc. (OTLK) no radar. Até a abertura, a reação às notícias e às perspectivas de lucro pode mudar o quadro.",
+  "markets": [
+    {
+      "name": "S&P 500 FUTUROS",
+      "value": "—"
+    },
+    {
+      "name": "NASDAQ-100 FUTUROS",
+      "value": "—"
+    },
+    {
+      "name": "DOW JONES FUTUROS",
+      "value": "—"
+    },
+    {
+      "name": "RUSSELL 2000 FUTUROS",
+      "value": "—"
+    }
+  ],
+  "drivers": [
+    {
+      "title": "Direção dos futuros",
+      "number": "Destaque 1",
+      "reason": "Direção dos futuros",
+      "impact": "A comparação entre os principais futuros ajuda a distinguir um movimento amplo de uma mudança concentrada em poucos setores. A comparação entre os contratos ajuda a avaliar a amplitude do movimento, sem antecipar o resultado do pregão à vista."
+    },
+    {
+      "title": "Balanços e perspectivas de lucro",
+      "number": "Destaque 2",
+      "reason": "Balanços e perspectivas de lucro",
+      "impact": "O radar corporativo destaca Sidus Space, Inc. (SIDU), Outlook Therapeutics, Inc. (OTLK), Permianville Royalty Trust (PVL). Receitas, margens e projeções dessas companhias podem alterar a percepção sobre a evolução dos lucros."
+    },
+    {
+      "title": "Juros e inflação",
+      "number": "Destaque 3",
+      "reason": "Juros e inflação",
+      "impact": "Juros e inflação aparecem entre os temas do noticiário. Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market Pulse",
+      "items": [
+        "O comportamento dos futuros antes da abertura ajuda a avaliar o apetite por risco.",
+        "Juros, notícias corporativas e expectativas econômicas podem alterar esse quadro até o início do pregão à vista."
+      ]
+    },
+    {
+      "title": "Premarket Movers",
+      "items": [
+        "Nvidia aparecem no noticiário acompanhado.",
+        "Notícias dessas empresas podem concentrar atenção em seus setores.",
+        "A reação merece ser acompanhada em conjunto com o comportamento dos futuros e das demais companhias do segmento."
+      ]
+    },
+    {
+      "title": "Earnings Radar",
+      "items": [
+        "Previstos para 01/01/2027: Sidus Space, Inc. (SIDU; horário não informado); Outlook Therapeutics, Inc. (OTLK; horário não informado; EPS esperado: ($0.08)); Permianville Royalty Trust (PVL; horário não informado).",
+        "As datas são previsões do calendário; a inclusão nesta lista não confirma que o resultado já foi divulgado."
+      ]
+    },
+    {
+      "title": "Market Themes",
+      "items": [
+        "Juros e inflação aparecem entre os temas do noticiário.",
+        "Mudanças nas expectativas para a política monetária podem afetar o custo de capital e a avaliação de empresas de crescimento; o efeito sobre as ações depende também das perspectivas de lucro."
+      ]
+    },
+    {
+      "title": "Brasil → EUA",
+      "items": [
+        "Para o investidor brasileiro, juros americanos e dólar influenciam tanto a avaliação dos ativos quanto a conversão de retornos para reais.",
+        "Uma mudança nesses fatores pode ampliar ou reduzir o efeito do desempenho das ações, conforme a exposição cambial da carteira."
+      ]
+    },
+    {
+      "title": "O que observar hoje",
+      "items": [
+        "Observar se o movimento dos futuros ganha amplitude e como as notícias afetam os setores na abertura.",
+        "No radar corporativo, Sidus Space, Inc. (SIDU) e Outlook Therapeutics, Inc. (OTLK) ajudam a acompanhar as expectativas de lucro.",
+        "As datas e as janelas dos balanços estão separadas no Earnings Radar; o calendário não comprova divulgação efetiva."
+      ]
+    }
+  ],
+  "agenda": [],
+  "sources": [
+    "www.stonex.com: S&P 500 Forecast: SPX rises after Oracle earnings & mixed PPI data - www.stonex.com — https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZlVCamRQM0I1VkU3S2F3SkJaYnBnZ2VvQncza0F4YjIwWE53UXFIQnU0RlFvOEc4Z1N5MnptNzdRUFVMNWpHWUZDOFZNSVRPWWZIcHdGOUVXUkJ0cXVmOWdVLTdEUEVZMndMNkFSbi1TaFNjWk9wLU9aeVBXQ3FPcEJYMkdFb1cyVUxVSzMwWm1kaWFfemF6bDJhTXhpTG1rMm9VLWw4NlRfWE5SNUYzM0tEU2h3RTJR?oc=5",
+    "Investor's Business Daily: Stock Market Today: Stock Market News And Analysis - Investor's Business Daily — https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdGl1MmxTM2JJa2pLNlFSWVhuZUd1ekRIeVpDcGVqckVJcloxaWlnRHJ3b0hqb291NXk4dlo0SmRQNlhDaGpubDh6ZWNTUHZiYVhjOVJINUxSYXE0NHRiNVE2OW51R2h4N1daaXRIdzVBR1UxT0g4?oc=5",
+    "Forex.com: S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline - Forex.com — https://news.google.com/rss/articles/CBMiygFBVV95cUxOM1REYkgzbVczbXB4bmQwaUxpUUlPYV9iRGllQXNPd3oxR2ZTZHNUZGxCS3htY2RyZWRMU05pNE5GeGRRSG11cURMQlVTUzY0TVQtejNsS2RqMDh3djc4SHloUk9zOXZZSXdJYm1pQmotLTJITkFiM0IyOXNzVTVtZExLR3J4bW14VE1nWWx3ODBHM2FtWHAweWtFTVdGREZ1OUs4Y1VqVzhfVzNNbml5V3VZcjJDYl9Fcmp2dW9sdjNjcWgxN3hONkJB?oc=5",
+    "CNBC: Will the Iran war end in 2027? Why experts see a prolonged standoff — https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+    "CNBC: The strongest El Niño in decades is set to push up shipping and food prices in 2027 — https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+    "CNBC: Trump hikes Canada auto tariffs to 35% — https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+    "Yahoo Finance: Roth Conversions: Your Tax Bracket Is Only A Start — https://www.trefis.com/stock/spy/articles/640824/roth-conversion-sweet-spot-medicare-costs-more-above-218-000/2026-12-31?.tsrc=rss",
+    "Yahoo Finance: AI Boom Or Bust? Plan $1 Million For Both — https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31?.tsrc=rss",
+    "Yahoo Finance: Growth May Slow. Is Your S&P 500 Fund Safe? — https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31?.tsrc=rss",
+    "Nasdaq — balanços previstos 2027-01-01 — https://www.nasdaq.com/market-activity/earnings?date=2027-01-01"
+  ],
+  "researchProvider": "free-web",
+  "researchAsOf": "2027-01-01T09:01:08.808Z",
+  "editorialMethod": "structured-no-ai"
+}
